@@ -1,0 +1,402 @@
+{
+  "status": "EXPLORATORY / NOVELTY UNVERIFIED",
+  "case": "W16 pure combinational broadcast decoder",
+  "scope": "ROM and 4-LUT4 verified over all 128 residues. Behavioral inverse shares correctness on D4.",
+  "toolchain": {
+    "yosys": "Yosys 0.69+post (git sha1 143eb14f9cc55d6f8927e68523b0c9d2166ed02c, Release, AppleClang clang++ 21.0.0.21000101)",
+    "abc": "UC Berkeley, ABC 1.01 (compiled Sep  9 2026 05:28:12)",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.6"
+  },
+  "started_utc": "2026-12-04T16:25:56.318770+00:00",
+  "source_sha256": {
+    "run_ablation.py": "575376fe0534f48919cc664fb5883a1ccf5d38d3ef3a75947537a1af04323adf",
+    "export.sv": "9fd235c6e5911d33229e8f88382efabeb9bd14dec78e3b70a41df11f969a17ce",
+    "expanded_rtl.sv": "d81a5b8f0b7fd23361ae4fb1e8292bd8830a233b973a9ab9962a17a02a7c309a",
+    "sky130_hd_tt.lib": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9",
+    "decoder.sv": "d357255f6fbfb02f7f18e0bdf992e8cd5195708ad3fb58172ea90facf8a84b0a",
+    "decoder_rom.sv": "b9ee478d9a82d16bfa809fe512c33d37da68332cc2326c8e418ca6b310a68e2c",
+    "domain_proof.sv": "c0fff17dcade00bd2382477b24db0c0d46dacedd5caeb776b214824c9c6d7744",
+    "aggressive-lut.abc": "68ce387b3b2775383f80004d3f0b31341921ec5e35c6bd11e49654219ccad463",
+    "aggressive-sky.abc": "cc51540e02c66c7dfc8640d38b6dbf8f9f8495d620bde6e09beafaec3a7e8f47",
+    "truth-table.csv": "113144ea151d47a468e8c7d28ab42cd4c871b343a990de7431d10e2fded5de69",
+    "make_truth_table.py": "0325876181d181bb273f29fb44c0a9ad6a5782617db4ead34c2d744c031e8632"
+  },
+  "explicit_structure": {
+    "lut4_instances": 4,
+    "logic_depth": 2
+  },
+  "results": [
+    {
+      "flow": "lut-default",
+      "top": "decoder_full",
+      "cells": {
+        "$lut": 171
+      },
+      "cell_count": 171,
+      "seconds": 0.1825290829874575,
+      "netlist_sha256": "49783d27875b69f2c63951d2df48eb03574444bd058008e20e4a9df0758af6f0",
+      "mapping_log": "lut-default-decoder_full.log",
+      "lut4_area": 171,
+      "lut_depth": 12,
+      "lut_input_counts": {
+        "2": 45,
+        "3": 55,
+        "4": 71
+      },
+      "mapped_equivalent": true,
+      "equivalence_seconds": 0.12724183313548565,
+      "proof_log": "lut-default-decoder_full-equiv.log"
+    },
+    {
+      "flow": "lut-default",
+      "top": "decoder_rom",
+      "cells": {
+        "$lut": 5
+      },
+      "cell_count": 5,
+      "seconds": 0.07751979189924896,
+      "netlist_sha256": "744504b2e3b2b496d500f2e3f662ce6b1ae5610a253817c71ef1dc1b8fd3e149",
+      "mapping_log": "lut-default-decoder_rom.log",
+      "lut4_area": 5,
+      "lut_depth": 3,
+      "lut_input_counts": {
+        "3": 2,
+        "4": 3
+      },
+      "mapped_equivalent": true,
+      "equivalence_seconds": 0.020350791048258543,
+      "proof_log": "lut-default-decoder_rom-equiv.log"
+    },
+    {
+      "flow": "lut-default",
+      "top": "decoder_explicit",
+      "cells": {
+        "$lut": 5
+      },
+      "cell_count": 5,
+      "seconds": 0.07693266589194536,
+      "netlist_sha256": "31e5e97aa84423e0b417269b307411751c09e1919ea4525ca5b039afedd68da5",
+      "mapping_log": "lut-default-decoder_explicit.log",
+      "lut4_area": 5,
+      "lut_depth": 3,
+      "lut_input_counts": {
+        "3": 2,
+        "4": 3
+      },
+      "mapped_equivalent": true,
+      "equivalence_seconds": 0.020427041919901967,
+      "proof_log": "lut-default-decoder_explicit-equiv.log"
+    },
+    {
+      "flow": "lut-aggressive",
+      "top": "decoder_full",
+      "cells": {
+        "$lut": 176
+      },
+      "cell_count": 176,
+      "seconds": 0.18723849998787045,
+      "netlist_sha256": "80059a4d030cebf0c96c91c9f89c264241e82ef78ecf14ccbd2d0bdc776ea08d",
+      "mapping_log": "lut-aggressive-decoder_full.log",
+      "lut4_area": 176,
+      "lut_depth": 11,
+      "lut_input_counts": {
+        "2": 32,
+        "3": 55,
+        "4": 89
+      },
+      "mapped_equivalent": true,
+      "equivalence_seconds": 0.13113829214125872,
+      "proof_log": "lut-aggressive-decoder_full-equiv.log"
+    },
+    {
+      "flow": "lut-aggressive",
+      "top": "decoder_rom",
+      "cells": {
+        "$lut": 5
+      },
+      "cell_count": 5,
+      "seconds": 0.07588874991051853,
+      "netlist_sha256": "744504b2e3b2b496d500f2e3f662ce6b1ae5610a253817c71ef1dc1b8fd3e149",
+      "mapping_log": "lut-aggressive-decoder_rom.log",
+      "lut4_area": 5,
+      "lut_depth": 3,
+      "lut_input_counts": {
+        "3": 2,
+        "4": 3
+      },
+      "mapped_equivalent": true,
+      "equivalence_seconds": 0.020329250022768974,
+      "proof_log": "lut-aggressive-decoder_rom-equiv.log"
+    },
+    {
+      "flow": "lut-aggressive",
+      "top": "decoder_explicit",
+      "cells": {
+        "$lut": 5
+      },
+      "cell_count": 5,
+      "seconds": 0.07721970789134502,
+      "netlist_sha256": "c5ac2c1664ed013816f4d6eeb5de2f8c1f081e641bbe8cdeec4714f81b570973",
+      "mapping_log": "lut-aggressive-decoder_explicit.log",
+      "lut4_area": 5,
+      "lut_depth": 3,
+      "lut_input_counts": {
+        "3": 2,
+        "4": 3
+      },
+      "mapped_equivalent": true,
+      "equivalence_seconds": 0.02012837491929531,
+      "proof_log": "lut-aggressive-decoder_explicit-equiv.log"
+    },
+    {
+      "flow": "sky-default",
+      "top": "decoder_full",
+      "cells": {
+        "sky130_fd_sc_hd__clkinv_1": 26,
+        "sky130_fd_sc_hd__nand3b_1": 2,
+        "sky130_fd_sc_hd__nand2b_1": 14,
+        "sky130_fd_sc_hd__o21ai_0": 17,
+        "sky130_fd_sc_hd__nor2_1": 31,
+        "sky130_fd_sc_hd__a21oi_1": 14,
+        "sky130_fd_sc_hd__xnor2_1": 42,
+        "sky130_fd_sc_hd__nor3_1": 16,
+        "sky130_fd_sc_hd__or3_1": 10,
+        "sky130_fd_sc_hd__o21a_1": 8,
+        "sky130_fd_sc_hd__maj3_1": 12,
+        "sky130_fd_sc_hd__xor2_1": 17,
+        "sky130_fd_sc_hd__nand2_1": 29,
+        "sky130_fd_sc_hd__and2_0": 7,
+        "sky130_fd_sc_hd__nand3_1": 6,
+        "sky130_fd_sc_hd__xnor3_1": 5,
+        "sky130_fd_sc_hd__nand4_1": 4,
+        "sky130_fd_sc_hd__and3_1": 7,
+        "sky130_fd_sc_hd__a2111oi_0": 2,
+        "sky130_fd_sc_hd__nor2b_1": 6,
+        "sky130_fd_sc_hd__o31ai_1": 4,
+        "sky130_fd_sc_hd__or2_0": 3,
+        "sky130_fd_sc_hd__a21o_1": 6,
+        "sky130_fd_sc_hd__a311o_1": 1,
+        "sky130_fd_sc_hd__o211ai_1": 4,
+        "sky130_fd_sc_hd__a211o_1": 3,
+        "sky130_fd_sc_hd__a31oi_1": 5,
+        "sky130_fd_sc_hd__a32oi_1": 1,
+        "sky130_fd_sc_hd__or4_1": 2,
+        "sky130_fd_sc_hd__a221o_1": 2,
+        "sky130_fd_sc_hd__a2111o_1": 1,
+        "sky130_fd_sc_hd__o2111ai_1": 2,
+        "sky130_fd_sc_hd__o2bb2ai_1": 1,
+        "sky130_fd_sc_hd__a211oi_1": 1,
+        "sky130_fd_sc_hd__o311ai_0": 3,
+        "sky130_fd_sc_hd__xor3_1": 4,
+        "sky130_fd_sc_hd__or3b_1": 1,
+        "sky130_fd_sc_hd__a21boi_0": 2,
+        "sky130_fd_sc_hd__a311oi_1": 1,
+        "sky130_fd_sc_hd__a31o_1": 1,
+        "sky130_fd_sc_hd__o31a_1": 1,
+        "sky130_fd_sc_hd__nor3b_1": 1,
+        "sky130_fd_sc_hd__a21bo_1": 1,
+        "sky130_fd_sc_hd__a22oi_1": 1
+      },
+      "cell_count": 327,
+      "seconds": 0.18395700003020465,
+      "netlist_sha256": "d3a075c048f1669a0996fb346a05b3aec023094e20f2b8af12aff9ff266eb63e",
+      "mapping_log": "sky-default-decoder_full.log",
+      "comb_stdcell_area_um2": 2207.1168,
+      "mapped_equivalent": true,
+      "equivalence_seconds": 0.23739199992269278,
+      "proof_log": "sky-default-decoder_full-equiv.log"
+    },
+    {
+      "flow": "sky-default",
+      "top": "decoder_rom",
+      "cells": {
+        "sky130_fd_sc_hd__nor2b_1": 2,
+        "sky130_fd_sc_hd__xnor2_1": 2,
+        "sky130_fd_sc_hd__xnor3_1": 1,
+        "sky130_fd_sc_hd__mux2i_1": 2,
+        "sky130_fd_sc_hd__mux2_1": 2
+      },
+      "cell_count": 9,
+      "seconds": 0.13251970778219402,
+      "netlist_sha256": "7742894d0f7f0bbeef659918d9378a1cf773f1f6ee3f239d6a603d00df5be720",
+      "mapping_log": "sky-default-decoder_rom.log",
+      "comb_stdcell_area_um2": 95.0912,
+      "mapped_equivalent": true,
+      "equivalence_seconds": 0.07721179188229144,
+      "proof_log": "sky-default-decoder_rom-equiv.log"
+    },
+    {
+      "flow": "sky-default",
+      "top": "decoder_explicit",
+      "cells": {
+        "sky130_fd_sc_hd__nor2b_1": 2,
+        "sky130_fd_sc_hd__xnor2_1": 2,
+        "sky130_fd_sc_hd__xnor3_1": 1,
+        "sky130_fd_sc_hd__mux2i_1": 2,
+        "sky130_fd_sc_hd__mux2_1": 2
+      },
+      "cell_count": 9,
+      "seconds": 0.13242537481710315,
+      "netlist_sha256": "3bbf2053c491e51b63fe54147b5768e28c9699314a18d124bc782f4babb47d63",
+      "mapping_log": "sky-default-decoder_explicit.log",
+      "comb_stdcell_area_um2": 95.0912,
+      "mapped_equivalent": true,
+      "equivalence_seconds": 0.07937895902432501,
+      "proof_log": "sky-default-decoder_explicit-equiv.log"
+    },
+    {
+      "flow": "sky-aggressive",
+      "top": "decoder_full",
+      "cells": {
+        "sky130_fd_sc_hd__clkinv_1": 14,
+        "sky130_fd_sc_hd__nor2_1": 31,
+        "sky130_fd_sc_hd__nand2_1": 26,
+        "sky130_fd_sc_hd__xor2_1": 49,
+        "sky130_fd_sc_hd__xnor2_1": 65,
+        "sky130_fd_sc_hd__nand3b_1": 1,
+        "sky130_fd_sc_hd__nor2b_1": 9,
+        "sky130_fd_sc_hd__and2_0": 11,
+        "sky130_fd_sc_hd__or3_1": 4,
+        "sky130_fd_sc_hd__o21a_1": 1,
+        "sky130_fd_sc_hd__maj3_1": 26,
+        "sky130_fd_sc_hd__nand2b_1": 9,
+        "sky130_fd_sc_hd__a21o_1": 2,
+        "sky130_fd_sc_hd__a211o_1": 2,
+        "sky130_fd_sc_hd__nor4bb_1": 1,
+        "sky130_fd_sc_hd__a22oi_1": 1,
+        "sky130_fd_sc_hd__nor4b_1": 1,
+        "sky130_fd_sc_hd__a311oi_1": 1,
+        "sky130_fd_sc_hd__or2_0": 9,
+        "sky130_fd_sc_hd__a21oi_1": 16,
+        "sky130_fd_sc_hd__o21ai_0": 18,
+        "sky130_fd_sc_hd__nor3_1": 4,
+        "sky130_fd_sc_hd__nor3b_1": 2,
+        "sky130_fd_sc_hd__o211ai_1": 1,
+        "sky130_fd_sc_hd__a21bo_1": 1,
+        "sky130_fd_sc_hd__o21bai_1": 3,
+        "sky130_fd_sc_hd__mux2_1": 1,
+        "sky130_fd_sc_hd__nand4_1": 2,
+        "sky130_fd_sc_hd__or4_1": 1,
+        "sky130_fd_sc_hd__nor4_1": 4,
+        "sky130_fd_sc_hd__and4_1": 1,
+        "sky130_fd_sc_hd__and3_1": 3,
+        "sky130_fd_sc_hd__o32ai_1": 2,
+        "sky130_fd_sc_hd__a2111oi_0": 1,
+        "sky130_fd_sc_hd__a221oi_1": 1,
+        "sky130_fd_sc_hd__nand3_1": 2,
+        "sky130_fd_sc_hd__a41oi_1": 1,
+        "sky130_fd_sc_hd__o31a_1": 2,
+        "sky130_fd_sc_hd__o41ai_1": 1,
+        "sky130_fd_sc_hd__o311a_1": 2,
+        "sky130_fd_sc_hd__a211oi_1": 1,
+        "sky130_fd_sc_hd__o221ai_1": 1,
+        "sky130_fd_sc_hd__a31oi_1": 1,
+        "sky130_fd_sc_hd__o2111ai_1": 1
+      },
+      "cell_count": 336,
+      "seconds": 0.18743825005367398,
+      "netlist_sha256": "941c8d726c53cb761af6977a025e47c3f8630c69b2d1d91bb5a439808fe852c7",
+      "mapping_log": "sky-aggressive-decoder_full.log",
+      "comb_stdcell_area_um2": 2330.9856,
+      "mapped_equivalent": true,
+      "equivalence_seconds": 0.23752179206348956,
+      "proof_log": "sky-aggressive-decoder_full-equiv.log"
+    },
+    {
+      "flow": "sky-aggressive",
+      "top": "decoder_rom",
+      "cells": {
+        "sky130_fd_sc_hd__xnor2_1": 2,
+        "sky130_fd_sc_hd__nor2b_1": 2,
+        "sky130_fd_sc_hd__xnor3_1": 1,
+        "sky130_fd_sc_hd__mux2_1": 2,
+        "sky130_fd_sc_hd__mux2i_1": 2
+      },
+      "cell_count": 9,
+      "seconds": 0.130515499971807,
+      "netlist_sha256": "4975b53c73e613974ce9aac7975b9f3bd04a640fe5cf5f375a5d9b8d1a738d87",
+      "mapping_log": "sky-aggressive-decoder_rom.log",
+      "comb_stdcell_area_um2": 95.0912,
+      "mapped_equivalent": true,
+      "equivalence_seconds": 0.07428633398376405,
+      "proof_log": "sky-aggressive-decoder_rom-equiv.log"
+    },
+    {
+      "flow": "sky-aggressive",
+      "top": "decoder_explicit",
+      "cells": {
+        "sky130_fd_sc_hd__xnor2_1": 2,
+        "sky130_fd_sc_hd__nor2b_1": 2,
+        "sky130_fd_sc_hd__xnor3_1": 1,
+        "sky130_fd_sc_hd__mux2i_1": 2,
+        "sky130_fd_sc_hd__mux2_1": 2
+      },
+      "cell_count": 9,
+      "seconds": 0.13231025007553399,
+      "netlist_sha256": "73b9eb62993214a607c466013b657c85c67907c82744742bb8ce1341cd4cc42f",
+      "mapping_log": "sky-aggressive-decoder_explicit.log",
+      "comb_stdcell_area_um2": 95.0912,
+      "mapped_equivalent": true,
+      "equivalence_seconds": 0.07970629213377833,
+      "proof_log": "sky-aggressive-decoder_explicit-equiv.log"
+    },
+    {
+      "flow": "xilinx-seven",
+      "top": "decoder_full",
+      "cells": {
+        "LUT3": 33,
+        "LUT4": 15,
+        "LUT6": 9,
+        "LUT2": 35,
+        "INV": 1,
+        "LUT5": 3,
+        "CARRY4": 15
+      },
+      "cell_count": 111,
+      "seconds": 1.6024616670329124,
+      "netlist_sha256": "d097f0437f40fd97e0de702ec46421c7ff096164ea0b00b92e73de459ae832d5",
+      "mapping_log": "xilinx-seven-decoder_full.log",
+      "xilinx_primitive_depth": 11,
+      "xilinx_lut_primitive_count": 95,
+      "mapped_equivalent": true,
+      "equivalence_seconds": 0.3525722920894623,
+      "proof_log": "xilinx-seven-decoder_full-equiv.log"
+    },
+    {
+      "flow": "xilinx-seven",
+      "top": "decoder_rom",
+      "cells": {
+        "LUT4": 1,
+        "LUT3": 1,
+        "LUT6": 2
+      },
+      "cell_count": 4,
+      "seconds": 1.4395752910058945,
+      "netlist_sha256": "9c50a713efdadc9a9e1d20664992da89b5c2057393957199337ab8ebba82fe2a",
+      "mapping_log": "xilinx-seven-decoder_rom.log",
+      "xilinx_primitive_depth": 2,
+      "xilinx_lut_primitive_count": 4,
+      "mapped_equivalent": true,
+      "equivalence_seconds": 0.17939629196189344,
+      "proof_log": "xilinx-seven-decoder_rom-equiv.log"
+    },
+    {
+      "flow": "xilinx-seven",
+      "top": "decoder_explicit",
+      "cells": {
+        "LUT2": 1,
+        "LUT6": 2
+      },
+      "cell_count": 3,
+      "seconds": 1.4269220409914851,
+      "netlist_sha256": "a49f93b57dd2134cb31cbd287228646f4cfb06868e8f7ea7092ba7610a0045ed",
+      "mapping_log": "xilinx-seven-decoder_explicit.log",
+      "xilinx_primitive_depth": 2,
+      "xilinx_lut_primitive_count": 3,
+      "mapped_equivalent": true,
+      "equivalence_seconds": 0.18382470798678696,
+      "proof_log": "xilinx-seven-decoder_explicit-equiv.log"
+    }
+  ]
+}

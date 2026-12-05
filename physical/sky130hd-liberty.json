@@ -1,0 +1,74 @@
+{
+  "source": "https://github.com/fossi-foundation/ciel-releases/releases/download/sky130-f6eeac7dad085ffcc829ccfd721f7b4ce39edcf7/sky130_fd_sc_hd.tar.zst",
+  "open_pdks_revision": "f6eeac7dad085ffcc829ccfd721f7b4ce39edcf7",
+  "asset_sha256": "47ad968db10c1bd776ce1bff72f2f3103668b0a606e62f6f1d531d58d9646c79",
+  "asset_bytes": 127482228,
+  "views": {
+    "ss_100C_1v60": {
+      "file": "sky130_fd_sc_hd__ss_100C_1v60.lib",
+      "member": "sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib",
+      "bytes": 12845260,
+      "sha256": "9b24f0db3967ac67b4cae1f74bb480fd47922d18d0ed577e3c121739b412c361",
+      "nominal_temperature_c": 100.0,
+      "nominal_voltage_v": 1.6,
+      "library": "sky130_fd_sc_hd__ss_100C_1v60",
+      "default_operating_conditions": "ss_100C_1v60",
+      "liberty_unit_fields": {
+        "time_unit": "1ns",
+        "voltage_unit": "1V",
+        "leakage_power_unit": "1nW",
+        "current_unit": "1mA"
+      }
+    },
+    "ff_n40C_1v95": {
+      "file": "sky130_fd_sc_hd__ff_n40C_1v95.lib",
+      "member": "sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib",
+      "bytes": 12918504,
+      "sha256": "fb61d91c55a7f85b1989e8149d040b13ba5e7f5478f5bf0c3c16c5da30720139",
+      "nominal_temperature_c": -40.0,
+      "nominal_voltage_v": 1.95,
+      "library": "sky130_fd_sc_hd__ff_n40C_1v95",
+      "default_operating_conditions": "ff_n40C_1v95",
+      "liberty_unit_fields": {
+        "time_unit": "1ns",
+        "voltage_unit": "1V",
+        "leakage_power_unit": "1nW",
+        "current_unit": "1mA"
+      }
+    },
+    "ff_100C_1v95": {
+      "file": "sky130_fd_sc_hd__ff_100C_1v95.lib",
+      "member": "sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_100C_1v95.lib",
+      "bytes": 12842685,
+      "sha256": "15c9ccefec536ff35d694314af5812e7c03b4e5a356ec8ea28f2e40bbeec04e7",
+      "nominal_temperature_c": 100.0,
+      "nominal_voltage_v": 1.95,
+      "library": "sky130_fd_sc_hd__ff_100C_1v95",
+      "default_operating_conditions": "ff_100C_1v95",
+      "liberty_unit_fields": {
+        "time_unit": "1ns",
+        "voltage_unit": "1V",
+        "leakage_power_unit": "1nW",
+        "current_unit": "1mA"
+      }
+    },
+    "tt_025C_1v80": {
+      "file": "sky130_fd_sc_hd__tt_025C_1v80.lib",
+      "member": "sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+      "bytes": 12841637,
+      "sha256": "8e78e14442062dba34d414fca6490b2f6b96038d4510d1438ca44fee31487135",
+      "nominal_temperature_c": 25.0,
+      "nominal_voltage_v": 1.8,
+      "library": "sky130_fd_sc_hd__tt_025C_1v80",
+      "default_operating_conditions": "tt_025C_1v80",
+      "liberty_unit_fields": {
+        "time_unit": "1ns",
+        "voltage_unit": "1V",
+        "leakage_power_unit": "1nW",
+        "current_unit": "1mA"
+      }
+    }
+  },
+  "expected_missing": [],
+  "ignored": []
+}

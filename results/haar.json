@@ -1,0 +1,76 @@
+{
+  "verified": true,
+  "raw_measurement_sha256": "9ea0230f168e58df66449e3e6de83528e1696b612ec5e60c468a6a84b3be3c09",
+  "stimulus_sha256": "beb5152803f141134e68673fe06a5c38a470a7edba709fbf7d0bc860d05cbf43",
+  "checked_frames": 512,
+  "annotated_pins": 2243,
+  "unannotated_pins": 2,
+  "route_drc_errors": 0,
+  "reg_to_reg_setup_slack_ns": "22.420721",
+  "reg_to_reg_hold_slack_ns": "0.529387",
+  "metrics": {
+    "stdcell_area_um2": "6044.55",
+    "minimum_register_period_ns": "2.579279",
+    "register_fmax_mhz": "387.70524631108157",
+    "io_constrained_fmax_mhz": "334.94",
+    "dynamic_power_uw": "585.1150000000",
+    "dynamic_energy_pj_per_sample": "14.62787500000000"
+  },
+  "comparison": {
+    "previous_w16_metrics": {
+      "broadcast": {
+        "case": "ecg_pair_w16_broadcast",
+        "width": "16",
+        "family": "broadcast",
+        "stdcell_area_um2": "5072.36",
+        "minimum_register_period_ns": "1.720838",
+        "register_fmax_mhz": "581.112226",
+        "register_hold_slack_ns": "0.325304",
+        "io_constrained_fmax_mhz": "323.74",
+        "io_hold_slack_ns": "0.325304",
+        "dynamic_power_uw": "659.1888000000",
+        "dynamic_energy_pj_per_sample": "16.47972000000000",
+        "route_drc_errors": "0",
+        "vcd_annotated_pins": "1306",
+        "vcd_unannotated_pins": "2",
+        "checked_frames": "512"
+      },
+      "sequential": {
+        "case": "ecg_pair_w16_sequential",
+        "width": "16",
+        "family": "sequential",
+        "stdcell_area_um2": "6059.56",
+        "minimum_register_period_ns": "2.693491",
+        "register_fmax_mhz": "371.265395",
+        "register_hold_slack_ns": "0.325420",
+        "io_constrained_fmax_mhz": "312.947",
+        "io_hold_slack_ns": "0.32542",
+        "dynamic_power_uw": "710.0993000000",
+        "dynamic_energy_pj_per_sample": "17.75248250000000",
+        "route_drc_errors": "0",
+        "vcd_annotated_pins": "1747",
+        "vcd_unannotated_pins": "2",
+        "checked_frames": "512"
+      }
+    },
+    "haar_change_percent_relative_to_previous": {
+      "broadcast": {
+        "stdcell_area_um2": "19.16642351883541389018129630",
+        "minimum_register_period_ns": "49.88505600178517675690564710",
+        "register_fmax_mhz": "-33.28220798591809871850811826",
+        "io_constrained_fmax_mhz": "3.459566318650769135726200000",
+        "dynamic_power_uw": "-11.23711446553703582342418439",
+        "dynamic_energy_pj_per_sample": "-11.23711446553703582342418439"
+      },
+      "sequential": {
+        "stdcell_area_um2": "-0.2477077543584022602301157200",
+        "minimum_register_period_ns": "-4.240296329187660177813848270",
+        "register_fmax_mhz": "4.428059154579049846539023700",
+        "io_constrained_fmax_mhz": "7.027707567096025844631838600",
+        "dynamic_power_uw": "-17.60096087969668467494616598",
+        "dynamic_energy_pj_per_sample": "-17.60096087969668467494616598"
+      }
+    },
+    "qualification": "Same I/II values, period, library, routing flow and activity method. Different registered interfaces and bit payloads."
+  }
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "case": "ecg_pair_w12_broadcast",
+    "gds_bytes": 499678,
+    "gds_sha256": "1172f9ad435424df15aad59db72754dc8a0902408c26d45ea9a50fb1776c1f5f",
+    "cells": 41,
+    "gds_box": [
+      0,
+      0,
+      91945,
+      91945
+    ],
+    "dbu_um": 0.0009999999999999998
+  },
+  {
+    "case": "ecg_pair_w12_sequential",
+    "gds_bytes": 621206,
+    "gds_sha256": "c7e44f920e69abfc4be1133de67d47f349f3fbeb88e4a82d74a02ae89ce66ac0",
+    "cells": 47,
+    "gds_box": [
+      0,
+      0,
+      102170,
+      102170
+    ],
+    "dbu_um": 0.0009999999999999998
+  },
+  {
+    "case": "ecg_pair_w16_broadcast",
+    "gds_bytes": 609420,
+    "gds_sha256": "3a9b3c9f14a83ff30425443f5577c1ddee76fdba281e3f789b27e7ae9c150b1a",
+    "cells": 43,
+    "gds_box": [
+      0,
+      0,
+      105940,
+      105940
+    ],
+    "dbu_um": 0.0009999999999999998
+  },
+  {
+    "case": "ecg_pair_w16_sequential",
+    "gds_bytes": 807426,
+    "gds_sha256": "f67129db22b9bfafb28d1c6636ef35523c461cb0606928bf912184e2b0ca1940",
+    "cells": 56,
+    "gds_box": [
+      0,
+      0,
+      118075,
+      118075
+    ],
+    "dbu_um": 0.0009999999999999998
+  },
+  {
+    "case": "ecg_pair_w24_broadcast",
+    "gds_bytes": 910920,
+    "gds_sha256": "e120e95ef57eda85cf0c41cb181499b2c1a862d04073bc0fac1b3fdf5d59fbdc",
+    "cells": 51,
+    "gds_box": [
+      0,
+      0,
+      130010,
+      130010
+    ],
+    "dbu_um": 0.0009999999999999998
+  },
+  {
+    "case": "ecg_pair_w24_sequential",
+    "gds_bytes": 1085642,
+    "gds_sha256": "ded901f8d271a994849ddb68328a859ebc0802ecde6fffc05082dbd1042e1bd3",
+    "cells": 54,
+    "gds_box": [
+      0,
+      0,
+      143630,
+      143630
+    ],
+    "dbu_um": 0.0009999999999999998
+  },
+  {
+    "case": "ecg_pair_w32_broadcast",
+    "gds_bytes": 1067318,
+    "gds_sha256": "28a95a84434531c717394b3fb067d1a15c42ae60f8108fccc15126854ed0c7ef",
+    "cells": 44,
+    "gds_box": [
+      0,
+      0,
+      150010,
+      150010
+    ],
+    "dbu_um": 0.0009999999999999998
+  },
+  {
+    "case": "ecg_pair_w32_sequential",
+    "gds_bytes": 1361108,
+    "gds_sha256": "187323ca8a79821f4e57b01f055dac643c270a064b9912b876914f28d8e9425d",
+    "cells": 54,
+    "gds_box": [
+      0,
+      0,
+      165150,
+      165150
+    ],
+    "dbu_um": 0.0009999999999999998
+  }
+]

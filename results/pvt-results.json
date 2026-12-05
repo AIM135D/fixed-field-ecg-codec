@@ -1,0 +1,2342 @@
+[
+  {
+    "case": "ecg_pair_w16_broadcast",
+    "corner": "ss_100C_1v60",
+    "liberty_sha256": "9b24f0db3967ac67b4cae1f74bb480fd47922d18d0ed577e3c121739b412c361",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 21.661118,
+        "launch_pins": 157,
+        "capture_pins": 157,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "u[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.660402,
+        "launch_pins": 157,
+        "capture_pins": 157,
+        "startpoint": "input_j[10]$_DFF_P_",
+        "endpoint": "y[9]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 21.661118,
+        "launch_pins": 63,
+        "capture_pins": 62,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "u[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 22.441759,
+        "launch_pins": 62,
+        "capture_pins": 32,
+        "startpoint": "z[0]$_DFF_P_",
+        "endpoint": "recovered_i[0]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.685533,
+        "launch_pins": 62,
+        "capture_pins": 32,
+        "startpoint": "x[4]$_DFF_P_",
+        "endpoint": "recovered_i[5]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 3.3388820000000017,
+      "register_fmax_mhz": 299.50144988651874,
+      "decoder_min_period_ns": 2.558240999999999,
+      "decoder_fmax_mhz": 390.8935866480134,
+      "encoder_min_period_ns": 3.3388820000000017,
+      "all_setup_slack_ns": 20.992931,
+      "all_hold_slack_ns": 0.660402
+    },
+    "power": {
+      "internal_w": 0.0003840661,
+      "switching_w": 0.0001364755,
+      "dynamic_w": 0.0005205416,
+      "leakage_w": 3.669886e-06,
+      "total_w": 0.0005242114,
+      "dynamic_pj_per_pair": 13.01354
+    }
+  },
+  {
+    "case": "ecg_pair_w16_sequential",
+    "corner": "ss_100C_1v60",
+    "liberty_sha256": "9b24f0db3967ac67b4cae1f74bb480fd47922d18d0ed577e3c121739b412c361",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 19.266573,
+        "launch_pins": 159,
+        "capture_pins": 159,
+        "startpoint": "z[1]$_DFF_P_",
+        "endpoint": "recovered_j[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.663581,
+        "launch_pins": 159,
+        "capture_pins": 159,
+        "startpoint": "input_a[4]$_DFF_P_",
+        "endpoint": "u[3]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 21.197496,
+        "launch_pins": 64,
+        "capture_pins": 63,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "z[14]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 19.266573,
+        "launch_pins": 63,
+        "capture_pins": 32,
+        "startpoint": "z[1]$_DFF_P_",
+        "endpoint": "recovered_j[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.920777,
+        "launch_pins": 63,
+        "capture_pins": 32,
+        "startpoint": "y[14]$_DFF_P_",
+        "endpoint": "recovered_j[15]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 5.733426999999999,
+      "register_fmax_mhz": 174.41575518446476,
+      "decoder_min_period_ns": 5.733426999999999,
+      "decoder_fmax_mhz": 174.41575518446476,
+      "encoder_min_period_ns": 3.802503999999999,
+      "all_setup_slack_ns": 19.266573,
+      "all_hold_slack_ns": 0.663581
+    },
+    "power": {
+      "internal_w": 0.0004041313,
+      "switching_w": 0.0001565265,
+      "dynamic_w": 0.0005606578,
+      "leakage_w": 4.144719e-06,
+      "total_w": 0.0005648024,
+      "dynamic_pj_per_pair": 14.016445000000001
+    }
+  },
+  {
+    "case": "ecg_pair_w16_haar",
+    "corner": "ss_100C_1v60",
+    "liberty_sha256": "9b24f0db3967ac67b4cae1f74bb480fd47922d18d0ed577e3c121739b412c361",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 19.818472,
+        "launch_pins": 97,
+        "capture_pins": 97,
+        "startpoint": "average[0]$_DFF_P_",
+        "endpoint": "recovered_j[10]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 1.080443,
+        "launch_pins": 97,
+        "capture_pins": 97,
+        "startpoint": "difference[0]$_DFF_P_",
+        "endpoint": "recovered_j[0]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 19.978405,
+        "launch_pins": 32,
+        "capture_pins": 33,
+        "startpoint": "input_j[0]$_DFF_P_",
+        "endpoint": "average[13]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 19.818472,
+        "launch_pins": 33,
+        "capture_pins": 32,
+        "startpoint": "average[0]$_DFF_P_",
+        "endpoint": "recovered_j[10]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 1.080443,
+        "launch_pins": 33,
+        "capture_pins": 32,
+        "startpoint": "difference[0]$_DFF_P_",
+        "endpoint": "recovered_j[0]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 5.181528,
+      "register_fmax_mhz": 192.9932637631216,
+      "decoder_min_period_ns": 5.181528,
+      "decoder_fmax_mhz": 192.9932637631216,
+      "encoder_min_period_ns": 5.021595000000001,
+      "all_setup_slack_ns": 19.818472,
+      "all_hold_slack_ns": 1.080443
+    },
+    "power": {
+      "internal_w": 0.000286862,
+      "switching_w": 0.0001728544,
+      "dynamic_w": 0.0004597164,
+      "leakage_w": 3.859736e-06,
+      "total_w": 0.0004635762,
+      "dynamic_pj_per_pair": 11.49291
+    }
+  },
+  {
+    "case": "ecg_pair_w12_broadcast",
+    "corner": "ss_100C_1v60",
+    "liberty_sha256": "9b24f0db3967ac67b4cae1f74bb480fd47922d18d0ed577e3c121739b412c361",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 22.007885,
+        "launch_pins": 117,
+        "capture_pins": 117,
+        "startpoint": "input_k[0]$_DFF_P_",
+        "endpoint": "z[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.661608,
+        "launch_pins": 117,
+        "capture_pins": 117,
+        "startpoint": "input_i[2]$_DFF_P_",
+        "endpoint": "x[1]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 22.007885,
+        "launch_pins": 47,
+        "capture_pins": 46,
+        "startpoint": "input_k[0]$_DFF_P_",
+        "endpoint": "z[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 22.522589,
+        "launch_pins": 46,
+        "capture_pins": 24,
+        "startpoint": "y[0]$_DFF_P_",
+        "endpoint": "recovered_i[0]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.699372,
+        "launch_pins": 46,
+        "capture_pins": 24,
+        "startpoint": "x[6]$_DFF_P_",
+        "endpoint": "recovered_i[7]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 2.9921149999999983,
+      "register_fmax_mhz": 334.21175322472584,
+      "decoder_min_period_ns": 2.477411,
+      "decoder_fmax_mhz": 403.6471945914505,
+      "encoder_min_period_ns": 2.9921149999999983,
+      "all_setup_slack_ns": 21.104855,
+      "all_hold_slack_ns": 0.661608
+    },
+    "power": {
+      "internal_w": 0.0003291267,
+      "switching_w": 0.0001037875,
+      "dynamic_w": 0.00043291419999999997,
+      "leakage_w": 2.871911e-06,
+      "total_w": 0.0004357861,
+      "dynamic_pj_per_pair": 10.822854999999999
+    }
+  },
+  {
+    "case": "ecg_pair_w12_sequential",
+    "corner": "ss_100C_1v60",
+    "liberty_sha256": "9b24f0db3967ac67b4cae1f74bb480fd47922d18d0ed577e3c121739b412c361",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 20.210321,
+        "launch_pins": 119,
+        "capture_pins": 119,
+        "startpoint": "z[1]$_DFF_P_",
+        "endpoint": "recovered_j[11]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.661611,
+        "launch_pins": 119,
+        "capture_pins": 119,
+        "startpoint": "input_a[10]$_DFF_P_",
+        "endpoint": "u[9]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 21.061758,
+        "launch_pins": 48,
+        "capture_pins": 47,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "z[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 20.210321,
+        "launch_pins": 47,
+        "capture_pins": 24,
+        "startpoint": "z[1]$_DFF_P_",
+        "endpoint": "recovered_j[11]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.92425,
+        "launch_pins": 47,
+        "capture_pins": 24,
+        "startpoint": "y[10]$_DFF_P_",
+        "endpoint": "recovered_j[11]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 4.789679,
+      "register_fmax_mhz": 208.78225868581174,
+      "decoder_min_period_ns": 4.789679,
+      "decoder_fmax_mhz": 208.78225868581174,
+      "encoder_min_period_ns": 3.938241999999999,
+      "all_setup_slack_ns": 20.210321,
+      "all_hold_slack_ns": 0.661611
+    },
+    "power": {
+      "internal_w": 0.0003399455,
+      "switching_w": 0.0001217676,
+      "dynamic_w": 0.00046171309999999997,
+      "leakage_w": 3.236422e-06,
+      "total_w": 0.0004649496,
+      "dynamic_pj_per_pair": 11.5428275
+    }
+  },
+  {
+    "case": "ecg_pair_w24_broadcast",
+    "corner": "ss_100C_1v60",
+    "liberty_sha256": "9b24f0db3967ac67b4cae1f74bb480fd47922d18d0ed577e3c121739b412c361",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 21.247076,
+        "launch_pins": 237,
+        "capture_pins": 237,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "u[16]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.656777,
+        "launch_pins": 237,
+        "capture_pins": 237,
+        "startpoint": "input_j[6]$_DFF_P_",
+        "endpoint": "y[5]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 21.247076,
+        "launch_pins": 95,
+        "capture_pins": 94,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "u[16]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 22.489805,
+        "launch_pins": 94,
+        "capture_pins": 48,
+        "startpoint": "z[0]$_DFF_P_",
+        "endpoint": "recovered_j[0]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.694225,
+        "launch_pins": 94,
+        "capture_pins": 48,
+        "startpoint": "y[6]$_DFF_P_",
+        "endpoint": "recovered_j[7]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 3.752924,
+      "register_fmax_mhz": 266.4588997805444,
+      "decoder_min_period_ns": 2.5101949999999995,
+      "decoder_fmax_mhz": 398.37542501678166,
+      "encoder_min_period_ns": 3.752924,
+      "all_setup_slack_ns": 21.032192,
+      "all_hold_slack_ns": 0.656777
+    },
+    "power": {
+      "internal_w": 0.0006070315,
+      "switching_w": 0.0001985015,
+      "dynamic_w": 0.000805533,
+      "leakage_w": 5.539761e-06,
+      "total_w": 0.0008110727,
+      "dynamic_pj_per_pair": 20.138325
+    }
+  },
+  {
+    "case": "ecg_pair_w24_sequential",
+    "corner": "ss_100C_1v60",
+    "liberty_sha256": "9b24f0db3967ac67b4cae1f74bb480fd47922d18d0ed577e3c121739b412c361",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 19.316813,
+        "launch_pins": 239,
+        "capture_pins": 239,
+        "startpoint": "y[0]$_DFF_P_",
+        "endpoint": "recovered_j[11]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.657194,
+        "launch_pins": 239,
+        "capture_pins": 239,
+        "startpoint": "input_a[19]$_DFF_P_",
+        "endpoint": "u[18]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 19.841171,
+        "launch_pins": 96,
+        "capture_pins": 95,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "z[20]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 19.316813,
+        "launch_pins": 95,
+        "capture_pins": 48,
+        "startpoint": "y[0]$_DFF_P_",
+        "endpoint": "recovered_j[11]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.926198,
+        "launch_pins": 95,
+        "capture_pins": 48,
+        "startpoint": "y[22]$_DFF_P_",
+        "endpoint": "recovered_j[23]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 5.683187,
+      "register_fmax_mhz": 175.95760970033186,
+      "decoder_min_period_ns": 5.683187,
+      "decoder_fmax_mhz": 175.95760970033186,
+      "encoder_min_period_ns": 5.158829000000001,
+      "all_setup_slack_ns": 19.316813,
+      "all_hold_slack_ns": 0.657194
+    },
+    "power": {
+      "internal_w": 0.0006183691,
+      "switching_w": 0.0002231766,
+      "dynamic_w": 0.0008415457,
+      "leakage_w": 6.130861e-06,
+      "total_w": 0.0008476765,
+      "dynamic_pj_per_pair": 21.038642499999998
+    }
+  },
+  {
+    "case": "ecg_pair_w32_broadcast",
+    "corner": "ss_100C_1v60",
+    "liberty_sha256": "9b24f0db3967ac67b4cae1f74bb480fd47922d18d0ed577e3c121739b412c361",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 20.180161,
+        "launch_pins": 317,
+        "capture_pins": 317,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "u[18]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.654426,
+        "launch_pins": 317,
+        "capture_pins": 317,
+        "startpoint": "input_j[11]$_DFF_P_",
+        "endpoint": "y[10]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 20.180161,
+        "launch_pins": 127,
+        "capture_pins": 126,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "u[18]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 22.570917,
+        "launch_pins": 126,
+        "capture_pins": 64,
+        "startpoint": "x[0]$_DFF_P_",
+        "endpoint": "recovered_i[0]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.68264,
+        "launch_pins": 126,
+        "capture_pins": 64,
+        "startpoint": "x[13]$_DFF_P_",
+        "endpoint": "recovered_i[14]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 4.819839000000002,
+      "register_fmax_mhz": 207.47580987663687,
+      "decoder_min_period_ns": 2.4290829999999985,
+      "decoder_fmax_mhz": 411.6779871251829,
+      "encoder_min_period_ns": 4.819839000000002,
+      "all_setup_slack_ns": 20.180161,
+      "all_hold_slack_ns": 0.654426
+    },
+    "power": {
+      "internal_w": 0.0007669496,
+      "switching_w": 0.0002608485,
+      "dynamic_w": 0.0010277981,
+      "leakage_w": 7.27967e-06,
+      "total_w": 0.001035078,
+      "dynamic_pj_per_pair": 25.6949525
+    }
+  },
+  {
+    "case": "ecg_pair_w32_sequential",
+    "corner": "ss_100C_1v60",
+    "liberty_sha256": "9b24f0db3967ac67b4cae1f74bb480fd47922d18d0ed577e3c121739b412c361",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 17.681519,
+        "launch_pins": 319,
+        "capture_pins": 319,
+        "startpoint": "y[0]$_DFF_P_",
+        "endpoint": "recovered_j[27]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.661639,
+        "launch_pins": 319,
+        "capture_pins": 319,
+        "startpoint": "input_a[7]$_DFF_P_",
+        "endpoint": "u[6]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 19.435034,
+        "launch_pins": 128,
+        "capture_pins": 127,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "z[30]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 17.681519,
+        "launch_pins": 127,
+        "capture_pins": 64,
+        "startpoint": "y[0]$_DFF_P_",
+        "endpoint": "recovered_j[27]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.941853,
+        "launch_pins": 127,
+        "capture_pins": 64,
+        "startpoint": "x[30]$_DFF_P_",
+        "endpoint": "recovered_i[31]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 7.3184809999999985,
+      "register_fmax_mhz": 136.64037660274042,
+      "decoder_min_period_ns": 7.3184809999999985,
+      "decoder_fmax_mhz": 136.64037660274042,
+      "encoder_min_period_ns": 5.564965999999998,
+      "all_setup_slack_ns": 17.681519,
+      "all_hold_slack_ns": 0.661639
+    },
+    "power": {
+      "internal_w": 0.0008376818,
+      "switching_w": 0.0003070637,
+      "dynamic_w": 0.0011447455000000001,
+      "leakage_w": 8.190884e-06,
+      "total_w": 0.001152936,
+      "dynamic_pj_per_pair": 28.618637500000002
+    }
+  },
+  {
+    "case": "ecg_pair_w16_broadcast",
+    "corner": "ff_n40C_1v95",
+    "liberty_sha256": "fb61d91c55a7f85b1989e8149d040b13ba5e7f5478f5bf0c3c16c5da30720139",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 23.903671,
+        "launch_pins": 157,
+        "capture_pins": 157,
+        "startpoint": "input_i[0]$_DFF_P_",
+        "endpoint": "u[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.200882,
+        "launch_pins": 157,
+        "capture_pins": 157,
+        "startpoint": "input_j[10]$_DFF_P_",
+        "endpoint": "y[9]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 23.903671,
+        "launch_pins": 63,
+        "capture_pins": 62,
+        "startpoint": "input_i[0]$_DFF_P_",
+        "endpoint": "u[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 24.179346,
+        "launch_pins": 62,
+        "capture_pins": 32,
+        "startpoint": "z[0]$_DFF_P_",
+        "endpoint": "recovered_i[0]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.214125,
+        "launch_pins": 62,
+        "capture_pins": 32,
+        "startpoint": "x[4]$_DFF_P_",
+        "endpoint": "recovered_i[5]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 1.0963290000000008,
+      "register_fmax_mhz": 912.1349521904458,
+      "decoder_min_period_ns": 0.8206540000000011,
+      "decoder_fmax_mhz": 1218.540334903624,
+      "encoder_min_period_ns": 1.0963290000000008,
+      "all_setup_slack_ns": 22.277901,
+      "all_hold_slack_ns": 0.200882
+    },
+    "power": {
+      "internal_w": 0.0005561043,
+      "switching_w": 0.0002103093,
+      "dynamic_w": 0.0007664136,
+      "leakage_w": 4.101473e-09,
+      "total_w": 0.0007664177,
+      "dynamic_pj_per_pair": 19.160339999999998
+    }
+  },
+  {
+    "case": "ecg_pair_w16_sequential",
+    "corner": "ff_n40C_1v95",
+    "liberty_sha256": "fb61d91c55a7f85b1989e8149d040b13ba5e7f5478f5bf0c3c16c5da30720139",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 23.337074,
+        "launch_pins": 159,
+        "capture_pins": 159,
+        "startpoint": "z[1]$_DFF_P_",
+        "endpoint": "recovered_j[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.200994,
+        "launch_pins": 159,
+        "capture_pins": 159,
+        "startpoint": "input_a[4]$_DFF_P_",
+        "endpoint": "u[3]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 23.83217,
+        "launch_pins": 64,
+        "capture_pins": 63,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "z[14]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 23.337074,
+        "launch_pins": 63,
+        "capture_pins": 32,
+        "startpoint": "z[1]$_DFF_P_",
+        "endpoint": "recovered_j[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.285802,
+        "launch_pins": 63,
+        "capture_pins": 32,
+        "startpoint": "y[14]$_DFF_P_",
+        "endpoint": "recovered_j[15]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 1.6629259999999988,
+      "register_fmax_mhz": 601.3496691975474,
+      "decoder_min_period_ns": 1.6629259999999988,
+      "decoder_fmax_mhz": 601.3496691975474,
+      "encoder_min_period_ns": 1.1678299999999986,
+      "all_setup_slack_ns": 22.209682,
+      "all_hold_slack_ns": 0.200994
+    },
+    "power": {
+      "internal_w": 0.0005825856,
+      "switching_w": 0.0002408259,
+      "dynamic_w": 0.0008234115,
+      "leakage_w": 4.825023e-09,
+      "total_w": 0.0008234164,
+      "dynamic_pj_per_pair": 20.5852875
+    }
+  },
+  {
+    "case": "ecg_pair_w16_haar",
+    "corner": "ff_n40C_1v95",
+    "liberty_sha256": "fb61d91c55a7f85b1989e8149d040b13ba5e7f5478f5bf0c3c16c5da30720139",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 23.43445,
+        "launch_pins": 97,
+        "capture_pins": 97,
+        "startpoint": "difference[2]$_DFF_P_",
+        "endpoint": "recovered_i[15]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.325437,
+        "launch_pins": 97,
+        "capture_pins": 97,
+        "startpoint": "difference[0]$_DFF_P_",
+        "endpoint": "recovered_j[0]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 23.510309,
+        "launch_pins": 32,
+        "capture_pins": 33,
+        "startpoint": "input_j[0]$_DFF_P_",
+        "endpoint": "average[13]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 23.43445,
+        "launch_pins": 33,
+        "capture_pins": 32,
+        "startpoint": "difference[2]$_DFF_P_",
+        "endpoint": "recovered_i[15]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.325437,
+        "launch_pins": 33,
+        "capture_pins": 32,
+        "startpoint": "difference[0]$_DFF_P_",
+        "endpoint": "recovered_j[0]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 1.5655500000000018,
+      "register_fmax_mhz": 638.7531538436964,
+      "decoder_min_period_ns": 1.5655500000000018,
+      "decoder_fmax_mhz": 638.7531538436964,
+      "encoder_min_period_ns": 1.4896910000000005,
+      "all_setup_slack_ns": 22.346596,
+      "all_hold_slack_ns": 0.325437
+    },
+    "power": {
+      "internal_w": 0.0004107296,
+      "switching_w": 0.000264267,
+      "dynamic_w": 0.0006749966,
+      "leakage_w": 4.351514e-09,
+      "total_w": 0.000675001,
+      "dynamic_pj_per_pair": 16.874914999999998
+    }
+  },
+  {
+    "case": "ecg_pair_w12_broadcast",
+    "corner": "ff_n40C_1v95",
+    "liberty_sha256": "fb61d91c55a7f85b1989e8149d040b13ba5e7f5478f5bf0c3c16c5da30720139",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 24.080391,
+        "launch_pins": 117,
+        "capture_pins": 117,
+        "startpoint": "input_i[0]$_DFF_P_",
+        "endpoint": "z[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.199758,
+        "launch_pins": 117,
+        "capture_pins": 117,
+        "startpoint": "input_i[2]$_DFF_P_",
+        "endpoint": "x[1]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 24.080391,
+        "launch_pins": 47,
+        "capture_pins": 46,
+        "startpoint": "input_i[0]$_DFF_P_",
+        "endpoint": "z[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 24.242601,
+        "launch_pins": 46,
+        "capture_pins": 24,
+        "startpoint": "y[0]$_DFF_P_",
+        "endpoint": "recovered_i[0]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.219481,
+        "launch_pins": 46,
+        "capture_pins": 24,
+        "startpoint": "x[6]$_DFF_P_",
+        "endpoint": "recovered_i[7]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 0.9196090000000012,
+      "register_fmax_mhz": 1087.4186746758662,
+      "decoder_min_period_ns": 0.7573989999999995,
+      "decoder_fmax_mhz": 1320.3080542752243,
+      "encoder_min_period_ns": 0.9196090000000012,
+      "all_setup_slack_ns": 22.325832,
+      "all_hold_slack_ns": 0.199758
+    },
+    "power": {
+      "internal_w": 0.0004753356,
+      "switching_w": 0.0001601054,
+      "dynamic_w": 0.000635441,
+      "leakage_w": 3.485659e-09,
+      "total_w": 0.0006354445,
+      "dynamic_pj_per_pair": 15.886025000000002
+    }
+  },
+  {
+    "case": "ecg_pair_w12_sequential",
+    "corner": "ff_n40C_1v95",
+    "liberty_sha256": "fb61d91c55a7f85b1989e8149d040b13ba5e7f5478f5bf0c3c16c5da30720139",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 23.521791,
+        "launch_pins": 119,
+        "capture_pins": 119,
+        "startpoint": "z[1]$_DFF_P_",
+        "endpoint": "recovered_j[11]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.199898,
+        "launch_pins": 119,
+        "capture_pins": 119,
+        "startpoint": "input_a[10]$_DFF_P_",
+        "endpoint": "u[9]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 23.844185,
+        "launch_pins": 48,
+        "capture_pins": 47,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "z[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 23.521791,
+        "launch_pins": 47,
+        "capture_pins": 24,
+        "startpoint": "z[1]$_DFF_P_",
+        "endpoint": "recovered_j[11]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.286468,
+        "launch_pins": 47,
+        "capture_pins": 24,
+        "startpoint": "y[10]$_DFF_P_",
+        "endpoint": "recovered_j[11]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 1.4782089999999997,
+      "register_fmax_mhz": 676.494325227353,
+      "decoder_min_period_ns": 1.4782089999999997,
+      "decoder_fmax_mhz": 676.494325227353,
+      "encoder_min_period_ns": 1.1558150000000005,
+      "all_setup_slack_ns": 22.246473,
+      "all_hold_slack_ns": 0.199898
+    },
+    "power": {
+      "internal_w": 0.0004913229,
+      "switching_w": 0.0001870346,
+      "dynamic_w": 0.0006783574999999999,
+      "leakage_w": 4.000068e-09,
+      "total_w": 0.0006783616,
+      "dynamic_pj_per_pair": 16.9589375
+    }
+  },
+  {
+    "case": "ecg_pair_w24_broadcast",
+    "corner": "ff_n40C_1v95",
+    "liberty_sha256": "fb61d91c55a7f85b1989e8149d040b13ba5e7f5478f5bf0c3c16c5da30720139",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 23.807667,
+        "launch_pins": 237,
+        "capture_pins": 237,
+        "startpoint": "input_i[0]$_DFF_P_",
+        "endpoint": "z[14]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.199062,
+        "launch_pins": 237,
+        "capture_pins": 237,
+        "startpoint": "input_j[6]$_DFF_P_",
+        "endpoint": "y[5]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 23.807667,
+        "launch_pins": 95,
+        "capture_pins": 94,
+        "startpoint": "input_i[0]$_DFF_P_",
+        "endpoint": "z[14]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 24.195925,
+        "launch_pins": 94,
+        "capture_pins": 48,
+        "startpoint": "z[0]$_DFF_P_",
+        "endpoint": "recovered_j[0]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.216588,
+        "launch_pins": 94,
+        "capture_pins": 48,
+        "startpoint": "y[6]$_DFF_P_",
+        "endpoint": "recovered_j[7]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 1.1923330000000014,
+      "register_fmax_mhz": 838.6918755079317,
+      "decoder_min_period_ns": 0.804075000000001,
+      "decoder_fmax_mhz": 1243.6650809936868,
+      "encoder_min_period_ns": 1.1923330000000014,
+      "all_setup_slack_ns": 22.285786,
+      "all_hold_slack_ns": 0.199062
+    },
+    "power": {
+      "internal_w": 0.0008748734,
+      "switching_w": 0.0003059759,
+      "dynamic_w": 0.0011808493,
+      "leakage_w": 6.300697e-09,
+      "total_w": 0.001180856,
+      "dynamic_pj_per_pair": 29.5212325
+    }
+  },
+  {
+    "case": "ecg_pair_w24_sequential",
+    "corner": "ff_n40C_1v95",
+    "liberty_sha256": "fb61d91c55a7f85b1989e8149d040b13ba5e7f5478f5bf0c3c16c5da30720139",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 23.325287,
+        "launch_pins": 239,
+        "capture_pins": 239,
+        "startpoint": "y[0]$_DFF_P_",
+        "endpoint": "recovered_j[6]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.197711,
+        "launch_pins": 239,
+        "capture_pins": 239,
+        "startpoint": "input_a[19]$_DFF_P_",
+        "endpoint": "u[18]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 23.449247,
+        "launch_pins": 96,
+        "capture_pins": 95,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "z[19]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 23.325287,
+        "launch_pins": 95,
+        "capture_pins": 48,
+        "startpoint": "y[0]$_DFF_P_",
+        "endpoint": "recovered_j[6]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.287127,
+        "launch_pins": 95,
+        "capture_pins": 48,
+        "startpoint": "y[22]$_DFF_P_",
+        "endpoint": "recovered_j[23]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 1.6747130000000006,
+      "register_fmax_mhz": 597.1172374012739,
+      "decoder_min_period_ns": 1.6747130000000006,
+      "decoder_fmax_mhz": 597.1172374012739,
+      "encoder_min_period_ns": 1.5507530000000003,
+      "all_setup_slack_ns": 22.178125,
+      "all_hold_slack_ns": 0.197711
+    },
+    "power": {
+      "internal_w": 0.0008916075,
+      "switching_w": 0.0003432848,
+      "dynamic_w": 0.0012348923000000001,
+      "leakage_w": 7.11429e-09,
+      "total_w": 0.001234899,
+      "dynamic_pj_per_pair": 30.8723075
+    }
+  },
+  {
+    "case": "ecg_pair_w32_broadcast",
+    "corner": "ff_n40C_1v95",
+    "liberty_sha256": "fb61d91c55a7f85b1989e8149d040b13ba5e7f5478f5bf0c3c16c5da30720139",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 23.511627,
+        "launch_pins": 317,
+        "capture_pins": 317,
+        "startpoint": "input_i[0]$_DFF_P_",
+        "endpoint": "u[18]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.196251,
+        "launch_pins": 317,
+        "capture_pins": 317,
+        "startpoint": "input_j[11]$_DFF_P_",
+        "endpoint": "y[10]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 23.511627,
+        "launch_pins": 127,
+        "capture_pins": 126,
+        "startpoint": "input_i[0]$_DFF_P_",
+        "endpoint": "u[18]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 24.224018,
+        "launch_pins": 126,
+        "capture_pins": 64,
+        "startpoint": "z[0]$_DFF_P_",
+        "endpoint": "recovered_i[0]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.211006,
+        "launch_pins": 126,
+        "capture_pins": 64,
+        "startpoint": "x[13]$_DFF_P_",
+        "endpoint": "recovered_i[14]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 1.4883729999999993,
+      "register_fmax_mhz": 671.8745905764217,
+      "decoder_min_period_ns": 0.7759819999999991,
+      "decoder_fmax_mhz": 1288.6896861009677,
+      "encoder_min_period_ns": 1.4883729999999993,
+      "all_setup_slack_ns": 22.241873,
+      "all_hold_slack_ns": 0.196251
+    },
+    "power": {
+      "internal_w": 0.001108285,
+      "switching_w": 0.0004022048,
+      "dynamic_w": 0.0015104898000000001,
+      "leakage_w": 7.910038e-09,
+      "total_w": 0.001510498,
+      "dynamic_pj_per_pair": 37.762245
+    }
+  },
+  {
+    "case": "ecg_pair_w32_sequential",
+    "corner": "ff_n40C_1v95",
+    "liberty_sha256": "fb61d91c55a7f85b1989e8149d040b13ba5e7f5478f5bf0c3c16c5da30720139",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 22.853186,
+        "launch_pins": 319,
+        "capture_pins": 319,
+        "startpoint": "y[0]$_DFF_P_",
+        "endpoint": "recovered_j[27]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.199916,
+        "launch_pins": 319,
+        "capture_pins": 319,
+        "startpoint": "input_a[7]$_DFF_P_",
+        "endpoint": "u[6]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 23.339331,
+        "launch_pins": 128,
+        "capture_pins": 127,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "z[30]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 22.853186,
+        "launch_pins": 127,
+        "capture_pins": 64,
+        "startpoint": "y[0]$_DFF_P_",
+        "endpoint": "recovered_j[27]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.295178,
+        "launch_pins": 127,
+        "capture_pins": 64,
+        "startpoint": "x[30]$_DFF_P_",
+        "endpoint": "recovered_i[31]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 2.146813999999999,
+      "register_fmax_mhz": 465.80653936484504,
+      "decoder_min_period_ns": 2.146813999999999,
+      "decoder_fmax_mhz": 465.80653936484504,
+      "encoder_min_period_ns": 1.6606689999999986,
+      "all_setup_slack_ns": 22.17835,
+      "all_hold_slack_ns": 0.199916
+    },
+    "power": {
+      "internal_w": 0.001206293,
+      "switching_w": 0.0004718495,
+      "dynamic_w": 0.0016781425,
+      "leakage_w": 9.628339e-09,
+      "total_w": 0.001678152,
+      "dynamic_pj_per_pair": 41.9535625
+    }
+  },
+  {
+    "case": "ecg_pair_w16_broadcast",
+    "corner": "ff_100C_1v95",
+    "liberty_sha256": "15c9ccefec536ff35d694314af5812e7c03b4e5a356ec8ea28f2e40bbeec04e7",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 23.898741,
+        "launch_pins": 157,
+        "capture_pins": 157,
+        "startpoint": "input_i[0]$_DFF_P_",
+        "endpoint": "u[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.207894,
+        "launch_pins": 157,
+        "capture_pins": 157,
+        "startpoint": "input_j[10]$_DFF_P_",
+        "endpoint": "y[9]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 23.898741,
+        "launch_pins": 63,
+        "capture_pins": 62,
+        "startpoint": "input_i[0]$_DFF_P_",
+        "endpoint": "u[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 24.193642,
+        "launch_pins": 62,
+        "capture_pins": 32,
+        "startpoint": "z[0]$_DFF_P_",
+        "endpoint": "recovered_i[0]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.220661,
+        "launch_pins": 62,
+        "capture_pins": 32,
+        "startpoint": "x[4]$_DFF_P_",
+        "endpoint": "recovered_i[5]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 1.1012589999999989,
+      "register_fmax_mhz": 908.0516027564823,
+      "decoder_min_period_ns": 0.8063579999999995,
+      "decoder_fmax_mhz": 1240.1439559104028,
+      "encoder_min_period_ns": 1.1012589999999989,
+      "all_setup_slack_ns": 22.280548,
+      "all_hold_slack_ns": 0.207894
+    },
+    "power": {
+      "internal_w": 0.0005964888,
+      "switching_w": 0.0002142293,
+      "dynamic_w": 0.0008107181,
+      "leakage_w": 6.955136e-06,
+      "total_w": 0.0008176732,
+      "dynamic_pj_per_pair": 20.267952500000003
+    }
+  },
+  {
+    "case": "ecg_pair_w16_sequential",
+    "corner": "ff_100C_1v95",
+    "liberty_sha256": "15c9ccefec536ff35d694314af5812e7c03b4e5a356ec8ea28f2e40bbeec04e7",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 23.333599,
+        "launch_pins": 159,
+        "capture_pins": 159,
+        "startpoint": "z[1]$_DFF_P_",
+        "endpoint": "recovered_j[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.207911,
+        "launch_pins": 159,
+        "capture_pins": 159,
+        "startpoint": "input_a[4]$_DFF_P_",
+        "endpoint": "u[3]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 23.806713,
+        "launch_pins": 64,
+        "capture_pins": 63,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "z[14]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 23.333599,
+        "launch_pins": 63,
+        "capture_pins": 32,
+        "startpoint": "z[1]$_DFF_P_",
+        "endpoint": "recovered_j[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.286745,
+        "launch_pins": 63,
+        "capture_pins": 32,
+        "startpoint": "y[14]$_DFF_P_",
+        "endpoint": "recovered_j[15]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 1.6664010000000005,
+      "register_fmax_mhz": 600.0956552474463,
+      "decoder_min_period_ns": 1.6664010000000005,
+      "decoder_fmax_mhz": 600.0956552474463,
+      "encoder_min_period_ns": 1.1932870000000015,
+      "all_setup_slack_ns": 22.20986,
+      "all_hold_slack_ns": 0.207911
+    },
+    "power": {
+      "internal_w": 0.0006200219,
+      "switching_w": 0.0002453381,
+      "dynamic_w": 0.0008653599999999999,
+      "leakage_w": 7.854122e-06,
+      "total_w": 0.0008732142,
+      "dynamic_pj_per_pair": 21.633999999999997
+    }
+  },
+  {
+    "case": "ecg_pair_w16_haar",
+    "corner": "ff_100C_1v95",
+    "liberty_sha256": "15c9ccefec536ff35d694314af5812e7c03b4e5a356ec8ea28f2e40bbeec04e7",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 23.490625,
+        "launch_pins": 97,
+        "capture_pins": 97,
+        "startpoint": "difference[2]$_DFF_P_",
+        "endpoint": "recovered_i[15]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.336752,
+        "launch_pins": 97,
+        "capture_pins": 97,
+        "startpoint": "difference[0]$_DFF_P_",
+        "endpoint": "recovered_j[0]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 23.529631,
+        "launch_pins": 32,
+        "capture_pins": 33,
+        "startpoint": "input_j[0]$_DFF_P_",
+        "endpoint": "average[13]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 23.490625,
+        "launch_pins": 33,
+        "capture_pins": 32,
+        "startpoint": "difference[2]$_DFF_P_",
+        "endpoint": "recovered_i[15]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.336752,
+        "launch_pins": 33,
+        "capture_pins": 32,
+        "startpoint": "difference[0]$_DFF_P_",
+        "endpoint": "recovered_j[0]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 1.5093749999999986,
+      "register_fmax_mhz": 662.5258799171849,
+      "decoder_min_period_ns": 1.5093749999999986,
+      "decoder_fmax_mhz": 662.5258799171849,
+      "encoder_min_period_ns": 1.4703690000000016,
+      "all_setup_slack_ns": 22.342663,
+      "all_hold_slack_ns": 0.336752
+    },
+    "power": {
+      "internal_w": 0.0004405667,
+      "switching_w": 0.0002688945,
+      "dynamic_w": 0.0007094612000000001,
+      "leakage_w": 7.301659e-06,
+      "total_w": 0.0007167628,
+      "dynamic_pj_per_pair": 17.736530000000002
+    }
+  },
+  {
+    "case": "ecg_pair_w12_broadcast",
+    "corner": "ff_100C_1v95",
+    "liberty_sha256": "15c9ccefec536ff35d694314af5812e7c03b4e5a356ec8ea28f2e40bbeec04e7",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 24.032351,
+        "launch_pins": 117,
+        "capture_pins": 117,
+        "startpoint": "input_i[0]$_DFF_P_",
+        "endpoint": "z[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.206983,
+        "launch_pins": 117,
+        "capture_pins": 117,
+        "startpoint": "input_i[2]$_DFF_P_",
+        "endpoint": "x[1]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 24.032351,
+        "launch_pins": 47,
+        "capture_pins": 46,
+        "startpoint": "input_i[0]$_DFF_P_",
+        "endpoint": "z[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 24.229704,
+        "launch_pins": 46,
+        "capture_pins": 24,
+        "startpoint": "y[0]$_DFF_P_",
+        "endpoint": "recovered_i[0]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.225657,
+        "launch_pins": 46,
+        "capture_pins": 24,
+        "startpoint": "x[6]$_DFF_P_",
+        "endpoint": "recovered_i[7]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 0.9676490000000015,
+      "register_fmax_mhz": 1033.4325773085059,
+      "decoder_min_period_ns": 0.7702959999999983,
+      "decoder_fmax_mhz": 1298.202249524861,
+      "encoder_min_period_ns": 0.9676490000000015,
+      "all_setup_slack_ns": 22.325626,
+      "all_hold_slack_ns": 0.206983
+    },
+    "power": {
+      "internal_w": 0.0005124903,
+      "switching_w": 0.0001631676,
+      "dynamic_w": 0.0006756579,
+      "leakage_w": 5.443767e-06,
+      "total_w": 0.0006811016,
+      "dynamic_pj_per_pair": 16.8914475
+    }
+  },
+  {
+    "case": "ecg_pair_w12_sequential",
+    "corner": "ff_100C_1v95",
+    "liberty_sha256": "15c9ccefec536ff35d694314af5812e7c03b4e5a356ec8ea28f2e40bbeec04e7",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 23.538654,
+        "launch_pins": 119,
+        "capture_pins": 119,
+        "startpoint": "z[1]$_DFF_P_",
+        "endpoint": "recovered_j[11]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.207004,
+        "launch_pins": 119,
+        "capture_pins": 119,
+        "startpoint": "input_a[10]$_DFF_P_",
+        "endpoint": "u[9]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 23.824957,
+        "launch_pins": 48,
+        "capture_pins": 47,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "z[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 23.538654,
+        "launch_pins": 47,
+        "capture_pins": 24,
+        "startpoint": "z[1]$_DFF_P_",
+        "endpoint": "recovered_j[11]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.287083,
+        "launch_pins": 47,
+        "capture_pins": 24,
+        "startpoint": "y[10]$_DFF_P_",
+        "endpoint": "recovered_j[11]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 1.461345999999999,
+      "register_fmax_mhz": 684.3006379050552,
+      "decoder_min_period_ns": 1.461345999999999,
+      "decoder_fmax_mhz": 684.3006379050552,
+      "encoder_min_period_ns": 1.1750429999999987,
+      "all_setup_slack_ns": 22.248257,
+      "all_hold_slack_ns": 0.207004
+    },
+    "power": {
+      "internal_w": 0.0005310933,
+      "switching_w": 0.0001906709,
+      "dynamic_w": 0.0007217642,
+      "leakage_w": 6.12973e-06,
+      "total_w": 0.000727894,
+      "dynamic_pj_per_pair": 18.044105000000002
+    }
+  },
+  {
+    "case": "ecg_pair_w24_broadcast",
+    "corner": "ff_100C_1v95",
+    "liberty_sha256": "15c9ccefec536ff35d694314af5812e7c03b4e5a356ec8ea28f2e40bbeec04e7",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 23.778032,
+        "launch_pins": 237,
+        "capture_pins": 237,
+        "startpoint": "input_i[0]$_DFF_P_",
+        "endpoint": "z[14]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.206135,
+        "launch_pins": 237,
+        "capture_pins": 237,
+        "startpoint": "input_j[6]$_DFF_P_",
+        "endpoint": "y[5]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 23.778032,
+        "launch_pins": 95,
+        "capture_pins": 94,
+        "startpoint": "input_i[0]$_DFF_P_",
+        "endpoint": "z[14]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 24.207664,
+        "launch_pins": 94,
+        "capture_pins": 48,
+        "startpoint": "z[0]$_DFF_P_",
+        "endpoint": "recovered_j[0]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.222989,
+        "launch_pins": 94,
+        "capture_pins": 48,
+        "startpoint": "y[6]$_DFF_P_",
+        "endpoint": "recovered_j[7]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 1.2219680000000004,
+      "register_fmax_mhz": 818.3520354051822,
+      "decoder_min_period_ns": 0.7923359999999988,
+      "decoder_fmax_mhz": 1262.0908301528664,
+      "encoder_min_period_ns": 1.2219680000000004,
+      "all_setup_slack_ns": 22.276251,
+      "all_hold_slack_ns": 0.206135
+    },
+    "power": {
+      "internal_w": 0.0009292474,
+      "switching_w": 0.0003111209,
+      "dynamic_w": 0.0012403683,
+      "leakage_w": 1.049836e-05,
+      "total_w": 0.001250867,
+      "dynamic_pj_per_pair": 31.0092075
+    }
+  },
+  {
+    "case": "ecg_pair_w24_sequential",
+    "corner": "ff_100C_1v95",
+    "liberty_sha256": "15c9ccefec536ff35d694314af5812e7c03b4e5a356ec8ea28f2e40bbeec04e7",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 23.321838,
+        "launch_pins": 239,
+        "capture_pins": 239,
+        "startpoint": "y[0]$_DFF_P_",
+        "endpoint": "recovered_j[6]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.204912,
+        "launch_pins": 239,
+        "capture_pins": 239,
+        "startpoint": "input_a[19]$_DFF_P_",
+        "endpoint": "u[18]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 23.437691,
+        "launch_pins": 96,
+        "capture_pins": 95,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "z[20]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 23.321838,
+        "launch_pins": 95,
+        "capture_pins": 48,
+        "startpoint": "y[0]$_DFF_P_",
+        "endpoint": "recovered_j[6]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.288181,
+        "launch_pins": 95,
+        "capture_pins": 48,
+        "startpoint": "y[22]$_DFF_P_",
+        "endpoint": "recovered_j[23]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 1.6781620000000004,
+      "register_fmax_mhz": 595.8900273036809,
+      "decoder_min_period_ns": 1.6781620000000004,
+      "decoder_fmax_mhz": 595.8900273036809,
+      "encoder_min_period_ns": 1.562308999999999,
+      "all_setup_slack_ns": 22.172031,
+      "all_hold_slack_ns": 0.204912
+    },
+    "power": {
+      "internal_w": 0.0009470711,
+      "switching_w": 0.000349095,
+      "dynamic_w": 0.0012961661,
+      "leakage_w": 1.161417e-05,
+      "total_w": 0.00130778,
+      "dynamic_pj_per_pair": 32.4041525
+    }
+  },
+  {
+    "case": "ecg_pair_w32_broadcast",
+    "corner": "ff_100C_1v95",
+    "liberty_sha256": "15c9ccefec536ff35d694314af5812e7c03b4e5a356ec8ea28f2e40bbeec04e7",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 23.528585,
+        "launch_pins": 317,
+        "capture_pins": 317,
+        "startpoint": "input_i[0]$_DFF_P_",
+        "endpoint": "u[18]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.203503,
+        "launch_pins": 317,
+        "capture_pins": 317,
+        "startpoint": "input_j[11]$_DFF_P_",
+        "endpoint": "y[10]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 23.528585,
+        "launch_pins": 127,
+        "capture_pins": 126,
+        "startpoint": "input_i[0]$_DFF_P_",
+        "endpoint": "u[18]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 24.233967,
+        "launch_pins": 126,
+        "capture_pins": 64,
+        "startpoint": "z[0]$_DFF_P_",
+        "endpoint": "recovered_i[0]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.217754,
+        "launch_pins": 126,
+        "capture_pins": 64,
+        "startpoint": "x[13]$_DFF_P_",
+        "endpoint": "recovered_i[14]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 1.4714150000000004,
+      "register_fmax_mhz": 679.6179188060471,
+      "decoder_min_period_ns": 0.7660330000000002,
+      "decoder_fmax_mhz": 1305.4267897074926,
+      "encoder_min_period_ns": 1.4714150000000004,
+      "all_setup_slack_ns": 22.235451,
+      "all_hold_slack_ns": 0.203503
+    },
+    "power": {
+      "internal_w": 0.00117724,
+      "switching_w": 0.0004086991,
+      "dynamic_w": 0.0015859391,
+      "leakage_w": 1.379459e-05,
+      "total_w": 0.001599733,
+      "dynamic_pj_per_pair": 39.6484775
+    }
+  },
+  {
+    "case": "ecg_pair_w32_sequential",
+    "corner": "ff_100C_1v95",
+    "liberty_sha256": "15c9ccefec536ff35d694314af5812e7c03b4e5a356ec8ea28f2e40bbeec04e7",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 22.848291,
+        "launch_pins": 319,
+        "capture_pins": 319,
+        "startpoint": "y[0]$_DFF_P_",
+        "endpoint": "recovered_j[27]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.207088,
+        "launch_pins": 319,
+        "capture_pins": 319,
+        "startpoint": "input_a[7]$_DFF_P_",
+        "endpoint": "u[6]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 23.32091,
+        "launch_pins": 128,
+        "capture_pins": 127,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "z[30]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 22.848291,
+        "launch_pins": 127,
+        "capture_pins": 64,
+        "startpoint": "y[0]$_DFF_P_",
+        "endpoint": "recovered_j[27]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.295392,
+        "launch_pins": 127,
+        "capture_pins": 64,
+        "startpoint": "x[30]$_DFF_P_",
+        "endpoint": "recovered_i[31]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 2.1517090000000003,
+      "register_fmax_mhz": 464.7468593569111,
+      "decoder_min_period_ns": 2.1517090000000003,
+      "decoder_fmax_mhz": 464.7468593569111,
+      "encoder_min_period_ns": 1.6790899999999986,
+      "all_setup_slack_ns": 22.174818,
+      "all_hold_slack_ns": 0.207088
+    },
+    "power": {
+      "internal_w": 0.00127962,
+      "switching_w": 0.0004798477,
+      "dynamic_w": 0.0017594677,
+      "leakage_w": 1.551148e-05,
+      "total_w": 0.001774979,
+      "dynamic_pj_per_pair": 43.986692500000004
+    }
+  },
+  {
+    "case": "ecg_pair_w16_broadcast",
+    "corner": "ciel_tt_025C_1v80",
+    "liberty_sha256": "8e78e14442062dba34d414fca6490b2f6b96038d4510d1438ca44fee31487135",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 23.279161,
+        "launch_pins": 157,
+        "capture_pins": 157,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "u[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.325304,
+        "launch_pins": 157,
+        "capture_pins": 157,
+        "startpoint": "input_j[10]$_DFF_P_",
+        "endpoint": "y[9]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 23.279161,
+        "launch_pins": 63,
+        "capture_pins": 62,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "u[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 23.698408,
+        "launch_pins": 62,
+        "capture_pins": 32,
+        "startpoint": "z[0]$_DFF_P_",
+        "endpoint": "recovered_i[0]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.344657,
+        "launch_pins": 62,
+        "capture_pins": 32,
+        "startpoint": "x[4]$_DFF_P_",
+        "endpoint": "recovered_i[5]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 1.7208390000000016,
+      "register_fmax_mhz": 581.1118878640007,
+      "decoder_min_period_ns": 1.3015919999999994,
+      "decoder_fmax_mhz": 768.2899095876438,
+      "encoder_min_period_ns": 1.7208390000000016,
+      "all_setup_slack_ns": 21.911098,
+      "all_hold_slack_ns": 0.325304
+    },
+    "power": {
+      "internal_w": 0.0004822712,
+      "switching_w": 0.0001769176,
+      "dynamic_w": 0.0006591888000000001,
+      "leakage_w": 2.015544e-09,
+      "total_w": 0.0006591909,
+      "dynamic_pj_per_pair": 16.479720000000004
+    }
+  },
+  {
+    "case": "ecg_pair_w16_sequential",
+    "corner": "ciel_tt_025C_1v80",
+    "liberty_sha256": "8e78e14442062dba34d414fca6490b2f6b96038d4510d1438ca44fee31487135",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 22.306509,
+        "launch_pins": 159,
+        "capture_pins": 159,
+        "startpoint": "z[1]$_DFF_P_",
+        "endpoint": "recovered_j[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.32542,
+        "launch_pins": 159,
+        "capture_pins": 159,
+        "startpoint": "input_a[4]$_DFF_P_",
+        "endpoint": "u[3]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 23.140783,
+        "launch_pins": 64,
+        "capture_pins": 63,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "z[14]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 22.306509,
+        "launch_pins": 63,
+        "capture_pins": 32,
+        "startpoint": "z[1]$_DFF_P_",
+        "endpoint": "recovered_j[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.445608,
+        "launch_pins": 63,
+        "capture_pins": 32,
+        "startpoint": "y[14]$_DFF_P_",
+        "endpoint": "recovered_j[15]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 2.6934910000000016,
+      "register_fmax_mhz": 371.26539498368453,
+      "decoder_min_period_ns": 2.6934910000000016,
+      "decoder_fmax_mhz": 371.26539498368453,
+      "encoder_min_period_ns": 1.859217000000001,
+      "all_setup_slack_ns": 21.804571,
+      "all_hold_slack_ns": 0.32542
+    },
+    "power": {
+      "internal_w": 0.0005075187,
+      "switching_w": 0.0002025806,
+      "dynamic_w": 0.0007100992999999999,
+      "leakage_w": 2.404658e-09,
+      "total_w": 0.0007101017,
+      "dynamic_pj_per_pair": 17.7524825
+    }
+  },
+  {
+    "case": "ecg_pair_w16_haar",
+    "corner": "ciel_tt_025C_1v80",
+    "liberty_sha256": "8e78e14442062dba34d414fca6490b2f6b96038d4510d1438ca44fee31487135",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 22.420721,
+        "launch_pins": 97,
+        "capture_pins": 97,
+        "startpoint": "difference[2]$_DFF_P_",
+        "endpoint": "recovered_i[15]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.529386,
+        "launch_pins": 97,
+        "capture_pins": 97,
+        "startpoint": "difference[0]$_DFF_P_",
+        "endpoint": "recovered_j[0]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 22.524973,
+        "launch_pins": 32,
+        "capture_pins": 33,
+        "startpoint": "input_j[0]$_DFF_P_",
+        "endpoint": "average[13]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 22.420721,
+        "launch_pins": 33,
+        "capture_pins": 32,
+        "startpoint": "difference[2]$_DFF_P_",
+        "endpoint": "recovered_i[15]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.529386,
+        "launch_pins": 33,
+        "capture_pins": 32,
+        "startpoint": "difference[0]$_DFF_P_",
+        "endpoint": "recovered_j[0]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 2.5792789999999997,
+      "register_fmax_mhz": 387.70524631108157,
+      "decoder_min_period_ns": 2.5792789999999997,
+      "decoder_fmax_mhz": 387.70524631108157,
+      "encoder_min_period_ns": 2.4750270000000008,
+      "all_setup_slack_ns": 22.014389,
+      "all_hold_slack_ns": 0.529386
+    },
+    "power": {
+      "internal_w": 0.0003624274,
+      "switching_w": 0.0002226876,
+      "dynamic_w": 0.000585115,
+      "leakage_w": 2.644053e-09,
+      "total_w": 0.0005851176,
+      "dynamic_pj_per_pair": 14.627875
+    }
+  },
+  {
+    "case": "ecg_pair_w12_broadcast",
+    "corner": "ciel_tt_025C_1v80",
+    "liberty_sha256": "8e78e14442062dba34d414fca6490b2f6b96038d4510d1438ca44fee31487135",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 23.535063,
+        "launch_pins": 117,
+        "capture_pins": 117,
+        "startpoint": "input_i[0]$_DFF_P_",
+        "endpoint": "z[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.323979,
+        "launch_pins": 117,
+        "capture_pins": 117,
+        "startpoint": "input_i[2]$_DFF_P_",
+        "endpoint": "x[1]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 23.535063,
+        "launch_pins": 47,
+        "capture_pins": 46,
+        "startpoint": "input_i[0]$_DFF_P_",
+        "endpoint": "z[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 23.780197,
+        "launch_pins": 46,
+        "capture_pins": 24,
+        "startpoint": "y[0]$_DFF_P_",
+        "endpoint": "recovered_i[0]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.352886,
+        "launch_pins": 46,
+        "capture_pins": 24,
+        "startpoint": "x[6]$_DFF_P_",
+        "endpoint": "recovered_i[7]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 1.464936999999999,
+      "register_fmax_mhz": 682.6232117831693,
+      "decoder_min_period_ns": 1.2198029999999989,
+      "decoder_fmax_mhz": 819.8045094166853,
+      "encoder_min_period_ns": 1.464936999999999,
+      "all_setup_slack_ns": 21.97822,
+      "all_hold_slack_ns": 0.323979
+    },
+    "power": {
+      "internal_w": 0.000412389,
+      "switching_w": 0.0001345428,
+      "dynamic_w": 0.0005469318,
+      "leakage_w": 1.580396e-09,
+      "total_w": 0.0005469334,
+      "dynamic_pj_per_pair": 13.673295
+    }
+  },
+  {
+    "case": "ecg_pair_w12_sequential",
+    "corner": "ciel_tt_025C_1v80",
+    "liberty_sha256": "8e78e14442062dba34d414fca6490b2f6b96038d4510d1438ca44fee31487135",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 22.620903,
+        "launch_pins": 119,
+        "capture_pins": 119,
+        "startpoint": "z[1]$_DFF_P_",
+        "endpoint": "recovered_j[11]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.324124,
+        "launch_pins": 119,
+        "capture_pins": 119,
+        "startpoint": "input_a[10]$_DFF_P_",
+        "endpoint": "u[9]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 23.13184,
+        "launch_pins": 48,
+        "capture_pins": 47,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "z[8]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 22.620903,
+        "launch_pins": 47,
+        "capture_pins": 24,
+        "startpoint": "z[1]$_DFF_P_",
+        "endpoint": "recovered_j[11]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.448633,
+        "launch_pins": 47,
+        "capture_pins": 24,
+        "startpoint": "y[10]$_DFF_P_",
+        "endpoint": "recovered_j[11]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 2.3790970000000016,
+      "register_fmax_mhz": 420.3275444422818,
+      "decoder_min_period_ns": 2.3790970000000016,
+      "decoder_fmax_mhz": 420.3275444422818,
+      "encoder_min_period_ns": 1.8681599999999996,
+      "all_setup_slack_ns": 21.853331,
+      "all_hold_slack_ns": 0.324124
+    },
+    "power": {
+      "internal_w": 0.0004262821,
+      "switching_w": 0.0001573931,
+      "dynamic_w": 0.0005836751999999999,
+      "leakage_w": 1.907852e-09,
+      "total_w": 0.0005836772,
+      "dynamic_pj_per_pair": 14.591879999999998
+    }
+  },
+  {
+    "case": "ecg_pair_w24_broadcast",
+    "corner": "ciel_tt_025C_1v80",
+    "liberty_sha256": "8e78e14442062dba34d414fca6490b2f6b96038d4510d1438ca44fee31487135",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 23.119293,
+        "launch_pins": 237,
+        "capture_pins": 237,
+        "startpoint": "input_i[0]$_DFF_P_",
+        "endpoint": "z[14]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.322503,
+        "launch_pins": 237,
+        "capture_pins": 237,
+        "startpoint": "input_j[6]$_DFF_P_",
+        "endpoint": "y[5]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 23.119293,
+        "launch_pins": 95,
+        "capture_pins": 94,
+        "startpoint": "input_i[0]$_DFF_P_",
+        "endpoint": "z[14]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 23.71917,
+        "launch_pins": 94,
+        "capture_pins": 48,
+        "startpoint": "z[0]$_DFF_P_",
+        "endpoint": "recovered_j[0]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.349779,
+        "launch_pins": 94,
+        "capture_pins": 48,
+        "startpoint": "y[6]$_DFF_P_",
+        "endpoint": "recovered_j[7]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 1.880707000000001,
+      "register_fmax_mhz": 531.7149348622617,
+      "decoder_min_period_ns": 1.2808300000000017,
+      "decoder_fmax_mhz": 780.743736483373,
+      "encoder_min_period_ns": 1.880707000000001,
+      "all_setup_slack_ns": 21.932514,
+      "all_hold_slack_ns": 0.322503
+    },
+    "power": {
+      "internal_w": 0.0007614549,
+      "switching_w": 0.0002573709,
+      "dynamic_w": 0.0010188258,
+      "leakage_w": 3.019248e-09,
+      "total_w": 0.001018829,
+      "dynamic_pj_per_pair": 25.470645
+    }
+  },
+  {
+    "case": "ecg_pair_w24_sequential",
+    "corner": "ciel_tt_025C_1v80",
+    "liberty_sha256": "8e78e14442062dba34d414fca6490b2f6b96038d4510d1438ca44fee31487135",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 22.25132,
+        "launch_pins": 239,
+        "capture_pins": 239,
+        "startpoint": "y[0]$_DFF_P_",
+        "endpoint": "recovered_j[11]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.321524,
+        "launch_pins": 239,
+        "capture_pins": 239,
+        "startpoint": "input_a[19]$_DFF_P_",
+        "endpoint": "u[18]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 22.497086,
+        "launch_pins": 96,
+        "capture_pins": 95,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "z[19]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 22.25132,
+        "launch_pins": 95,
+        "capture_pins": 48,
+        "startpoint": "y[0]$_DFF_P_",
+        "endpoint": "recovered_j[11]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.448482,
+        "launch_pins": 95,
+        "capture_pins": 48,
+        "startpoint": "y[22]$_DFF_P_",
+        "endpoint": "recovered_j[23]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 2.7486800000000002,
+      "register_fmax_mhz": 363.8109929129618,
+      "decoder_min_period_ns": 2.7486800000000002,
+      "decoder_fmax_mhz": 363.8109929129618,
+      "encoder_min_period_ns": 2.5029140000000005,
+      "all_setup_slack_ns": 21.76059,
+      "all_hold_slack_ns": 0.321524
+    },
+    "power": {
+      "internal_w": 0.0007764653,
+      "switching_w": 0.0002888791,
+      "dynamic_w": 0.0010653444,
+      "leakage_w": 3.542746e-09,
+      "total_w": 0.001065348,
+      "dynamic_pj_per_pair": 26.63361
+    }
+  },
+  {
+    "case": "ecg_pair_w32_broadcast",
+    "corner": "ciel_tt_025C_1v80",
+    "liberty_sha256": "8e78e14442062dba34d414fca6490b2f6b96038d4510d1438ca44fee31487135",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 22.603855,
+        "launch_pins": 317,
+        "capture_pins": 317,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "u[18]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.319935,
+        "launch_pins": 317,
+        "capture_pins": 317,
+        "startpoint": "input_j[11]$_DFF_P_",
+        "endpoint": "y[10]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 22.603855,
+        "launch_pins": 127,
+        "capture_pins": 126,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "u[18]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 23.767317,
+        "launch_pins": 126,
+        "capture_pins": 64,
+        "startpoint": "z[0]$_DFF_P_",
+        "endpoint": "recovered_i[0]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.34255,
+        "launch_pins": 126,
+        "capture_pins": 64,
+        "startpoint": "x[13]$_DFF_P_",
+        "endpoint": "recovered_i[14]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 2.3961450000000006,
+      "register_fmax_mhz": 417.33701424579885,
+      "decoder_min_period_ns": 1.2326830000000015,
+      "decoder_fmax_mhz": 811.2385747187222,
+      "encoder_min_period_ns": 2.3961450000000006,
+      "all_setup_slack_ns": 21.865477,
+      "all_hold_slack_ns": 0.319935
+    },
+    "power": {
+      "internal_w": 0.0009633551,
+      "switching_w": 0.0003382848,
+      "dynamic_w": 0.0013016399,
+      "leakage_w": 3.942654e-09,
+      "total_w": 0.001301644,
+      "dynamic_pj_per_pair": 32.540997499999996
+    }
+  },
+  {
+    "case": "ecg_pair_w32_sequential",
+    "corner": "ciel_tt_025C_1v80",
+    "liberty_sha256": "8e78e14442062dba34d414fca6490b2f6b96038d4510d1438ca44fee31487135",
+    "clock_ns": 25.0,
+    "paths": {
+      "register_setup": {
+        "slack_ns": 21.480179,
+        "launch_pins": 319,
+        "capture_pins": 319,
+        "startpoint": "y[0]$_DFF_P_",
+        "endpoint": "recovered_j[27]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "register_hold": {
+        "slack_ns": 0.324434,
+        "launch_pins": 319,
+        "capture_pins": 319,
+        "startpoint": "input_a[7]$_DFF_P_",
+        "endpoint": "u[6]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "encoder_setup": {
+        "slack_ns": 22.299089,
+        "launch_pins": 128,
+        "capture_pins": 127,
+        "startpoint": "input_a[0]$_DFF_P_",
+        "endpoint": "z[30]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_setup": {
+        "slack_ns": 21.480179,
+        "launch_pins": 127,
+        "capture_pins": 64,
+        "startpoint": "y[0]$_DFF_P_",
+        "endpoint": "recovered_j[27]$_DFF_P_",
+        "propagated_clock": true
+      },
+      "decoder_hold": {
+        "slack_ns": 0.460667,
+        "launch_pins": 127,
+        "capture_pins": 64,
+        "startpoint": "x[30]$_DFF_P_",
+        "endpoint": "recovered_i[31]$_DFF_P_",
+        "propagated_clock": true
+      }
+    },
+    "rates": {
+      "register_min_period_ns": 3.5198210000000003,
+      "register_fmax_mhz": 284.10535649398076,
+      "decoder_min_period_ns": 3.5198210000000003,
+      "decoder_fmax_mhz": 284.10535649398076,
+      "encoder_min_period_ns": 2.7009110000000014,
+      "all_setup_slack_ns": 21.480179,
+      "all_hold_slack_ns": 0.324434
+    },
+    "power": {
+      "internal_w": 0.001051111,
+      "switching_w": 0.0003971736,
+      "dynamic_w": 0.0014482846,
+      "leakage_w": 4.693199e-09,
+      "total_w": 0.001448289,
+      "dynamic_pj_per_pair": 36.207114999999995
+    }
+  }
+]

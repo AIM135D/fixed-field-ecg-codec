@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.vcd
+replay-output/
+proofs/results/decoder-verification.json

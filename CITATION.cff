@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: Cite this version when using the software or reproducing the manuscript results.
+title: Fixed-field ECG codec
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Chen
+    given-names: Yiming
+  - family-names: Cheng
+    given-names: Mengting
+  - family-names: Liu
+    given-names: Xin
+  - family-names: Gong
+    given-names: Yuehong
+repository-code: https://github.com/AIM135D/fixed-field-ecg-codec
+keywords:
+  - fixed-point arithmetic
+  - zero-error recovery
+  - scalar quantization
+  - electrocardiogram
+  - hardware reproduction
