@@ -124,11 +124,11 @@ def measure_power(files, case_dir, bench_dir, models, period):
 
 
 def route_evidence(work, name):
-    receipt=work/f"{name}.receipt.json"
-    if not receipt.is_file():
+    route_metadata=work/f"{name}.route.json"
+    if not route_metadata.is_file():
         return None
     try:
-        result=json.loads(receipt.read_text())
+        result=json.loads(route_metadata.read_text())
     except json.JSONDecodeError:
         return None
     recovered=work/f"{name}.gds-recovery.json"

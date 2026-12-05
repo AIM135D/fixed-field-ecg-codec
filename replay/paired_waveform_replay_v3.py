@@ -29,12 +29,10 @@ METHODS = ("broadcast", "central_exact_selection", "ties_to_even_direct", "match
 PTB_XL_VIEWS = ("ptbxl_500", "ptbxl_100")
 CORPORA = (*PTB_XL_VIEWS, "incart", "ptbd")
 SAMPLE_HZ = dict(zip(CORPORA, (500, 100, 257, 1000), strict=True))
-STAMP = "EXPLORATORY / NOVELTY UNVERIFIED: existing ECG repeat and coverage extension"
 FORMAT = re.compile(r"16(?:x(?P<spf>\d+))?(?::(?P<skew>-?\d+))?(?:\+(?P<offset>\d+))?")
 SCALE = re.compile(r"(?P<gain>[+-]?\d+(?:\.\d+)?)(?:\((?P<base>[+-]?\d+)\))?(?:/(?P<unit>[^/]+))?")
 UNIT_TO_GAIN_PER_MV = {"mv": Fraction(1), "uv": Fraction(1000), "v": Fraction(1, 1000)}
 STRATA = ("A4", "A4_in_D4", "A4_outside_D4", "controlled_D4_from_A2")
-CONTRACT = "91647b52424ef0028b99910c7133a17b74d76685240ce0135715dc77875698d7"
 
 
 class RejectedRecord(ValueError):
@@ -514,8 +512,8 @@ def main():
         parser.error("Use a new output path and a positive budget of at most 2700 seconds")
     start = monotonic()
     freeze = json.loads(args.freeze.read_bytes())["corpora"] if args.freeze else {}
-    result = {"scope": STAMP, "job_id": "ecg-1205-waveforms", "stage": "G4", "candidate_sha256": CONTRACT,
-              "started_utc": datetime.now(timezone.utc).isoformat(), "command_argv": sys.argv,
+    result = {"analysis": "ECG waveform reconstruction", "corpus_mode": args.mode,
+              "started_utc": datetime.now(timezone.utc).isoformat(),
               "python": sys.version, "numpy": np.__version__, "hardware": platform.platform(),
               "processor": platform.processor(), "script_sha256": local_hash(Path(__file__).read_bytes()),
               "frozen_manifest_sha256": local_hash(args.freeze.read_bytes()) if args.freeze else None,

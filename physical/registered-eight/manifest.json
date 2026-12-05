@@ -1,5 +1,5 @@
 {
-  "scope": "exactly eight registered phase-preserving SKY130HD cases",
+  "description": "exactly eight registered phase-preserving SKY130HD cases",
   "source_area_result_sha256": "3c377fa20efdad21e80b0c794f544607dd6c07412a306bc019cec19a3c1ddd45",
   "sampling_latency_cycles": 2,
   "runs": [
@@ -14,8 +14,7 @@
       "rtl_test": "passed",
       "vector_count": 512,
       "stimulus_sha256": "e1ee310cc6ae5bc3a17f8f35f1c7cfc7fe5887218b8b7ac7980ce588ffb35817",
-      "config": "ecg_pair_w12_broadcast/config.mk",
-      "physical_result": "pending"
+      "config": "ecg_pair_w12_broadcast/config.mk"
     },
     {
       "top": "ecg_pair_w12_sequential",
@@ -28,8 +27,7 @@
       "rtl_test": "passed",
       "vector_count": 512,
       "stimulus_sha256": "e1ee310cc6ae5bc3a17f8f35f1c7cfc7fe5887218b8b7ac7980ce588ffb35817",
-      "config": "ecg_pair_w12_sequential/config.mk",
-      "physical_result": "pending"
+      "config": "ecg_pair_w12_sequential/config.mk"
     },
     {
       "top": "ecg_pair_w16_broadcast",
@@ -42,8 +40,7 @@
       "rtl_test": "passed",
       "vector_count": 512,
       "stimulus_sha256": "beb5152803f141134e68673fe06a5c38a470a7edba709fbf7d0bc860d05cbf43",
-      "config": "ecg_pair_w16_broadcast/config.mk",
-      "physical_result": "pending"
+      "config": "ecg_pair_w16_broadcast/config.mk"
     },
     {
       "top": "ecg_pair_w16_sequential",
@@ -56,8 +53,7 @@
       "rtl_test": "passed",
       "vector_count": 512,
       "stimulus_sha256": "beb5152803f141134e68673fe06a5c38a470a7edba709fbf7d0bc860d05cbf43",
-      "config": "ecg_pair_w16_sequential/config.mk",
-      "physical_result": "pending"
+      "config": "ecg_pair_w16_sequential/config.mk"
     },
     {
       "top": "ecg_pair_w24_broadcast",
@@ -70,8 +66,7 @@
       "rtl_test": "passed",
       "vector_count": 512,
       "stimulus_sha256": "145f3b757bf2df9ddc13c3576143899c4b27bf25b356d7139babda066c8bb866",
-      "config": "ecg_pair_w24_broadcast/config.mk",
-      "physical_result": "pending"
+      "config": "ecg_pair_w24_broadcast/config.mk"
     },
     {
       "top": "ecg_pair_w24_sequential",
@@ -84,8 +79,7 @@
       "rtl_test": "passed",
       "vector_count": 512,
       "stimulus_sha256": "145f3b757bf2df9ddc13c3576143899c4b27bf25b356d7139babda066c8bb866",
-      "config": "ecg_pair_w24_sequential/config.mk",
-      "physical_result": "pending"
+      "config": "ecg_pair_w24_sequential/config.mk"
     },
     {
       "top": "ecg_pair_w32_broadcast",
@@ -98,8 +92,7 @@
       "rtl_test": "passed",
       "vector_count": 512,
       "stimulus_sha256": "d39a918c639e19416ef242da033033bc640c1c8371e7a2f90a4a3f83920e8b03",
-      "config": "ecg_pair_w32_broadcast/config.mk",
-      "physical_result": "pending"
+      "config": "ecg_pair_w32_broadcast/config.mk"
     },
     {
       "top": "ecg_pair_w32_sequential",
@@ -112,8 +105,7 @@
       "rtl_test": "passed",
       "vector_count": 512,
       "stimulus_sha256": "d39a918c639e19416ef242da033033bc640c1c8371e7a2f90a4a3f83920e8b03",
-      "config": "ecg_pair_w32_sequential/config.mk",
-      "physical_result": "pending"
+      "config": "ecg_pair_w32_sequential/config.mk"
     }
   ]
 }

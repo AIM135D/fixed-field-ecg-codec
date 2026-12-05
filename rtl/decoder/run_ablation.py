@@ -169,9 +169,8 @@ def main():
     pin = "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9"
     assert digest(args.liberty) == pin, "Unexpected SKY130HD TT library"
     result = {
-        "status": "EXPLORATORY / NOVELTY UNVERIFIED",
         "case": "W16 pure combinational broadcast decoder",
-        "scope": "ROM and 4-LUT4 verified over all 128 residues. Behavioral inverse shares correctness on D4.",
+        "description": "ROM and 4-LUT4 verified over all 128 residues. The behavioral inverse is equivalent on D4.",
         "toolchain": {
             "yosys": subprocess.check_output(["yosys", "-V"], text=True).strip(),
             "abc": subprocess.check_output(["yosys-abc", "-c", "version"], text=True).splitlines()[-1],

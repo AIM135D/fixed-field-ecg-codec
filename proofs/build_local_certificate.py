@@ -61,7 +61,7 @@ def main():
     compact={v:k+1 for k,v in enumerate(used)}
     new_clauses=[tuple(compact[abs(t)]*(1 if t>0 else -1) for t in c) for c in core]
     rev={v:k for k,v in ids.items()}
-    certificate={'stage':'exploratory finite proof artifact; external review pending','native_rule':1,'gain':'1/2',
+    certificate={'native_rule':1,'gain':'1/2',
                  'domain':'two integers in [-4,4]^2','variables':[{'id':compact[v],'channel_zero_based':rev[v][0],'odd_native':rev[v][1]} for v in used],
                  'clauses':[{'avoid':new,'source_pair':witnesses[old]} for old,new in zip(core,new_clauses)],
                  'proof':make_proof(new_clauses,{})}

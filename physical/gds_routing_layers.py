@@ -22,16 +22,16 @@ def polygon_path(polygon, center_x, center_y, dbu):
     )
 
 
-def read_routing(path, receipt):
+def read_routing(path, metadata):
     data = path.read_bytes()
     digest = sha256(data).hexdigest()
-    if digest != receipt["gds_sha256"] or len(data) != receipt["gds_bytes"]:
-        raise ValueError(f"Archived GDS identity differs for {receipt['case']}")
+    if digest != metadata["gds_sha256"] or len(data) != metadata["gds_bytes"]:
+        raise ValueError(f"Archived GDS identity differs for {metadata['case']}")
     layout = db.Layout()
     layout.read(str(path))
     top = layout.top_cell()
     bounds = top.bbox()
-    assert [bounds.left, bounds.bottom, bounds.right, bounds.top] == receipt["gds_box"]
+    assert [bounds.left, bounds.bottom, bounds.right, bounds.top] == metadata["gds_box"]
     center_x = (bounds.left + bounds.right) / 2
     center_y = (bounds.bottom + bounds.top) / 2
     layers = {}
@@ -57,9 +57,9 @@ def read_routing(path, receipt):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("results", type=Path, help="Directory containing the two OpenROAD design directories.")
-    parser.add_argument("receipt", type=Path, help="JSON readback receipt identifying the original layouts.")
+    parser.add_argument("metadata", type=Path, help="JSON readback metadata identifying the original layouts.")
     args = parser.parse_args()
-    archive = {entry["case"]: entry for entry in json.loads(args.receipt.read_text())}
+    archive = {entry["case"]: entry for entry in json.loads(args.metadata.read_text())}
     result = {}
     for name in ("broadcast", "sequential"):
         case = f"ecg_pair_w16_{name}"

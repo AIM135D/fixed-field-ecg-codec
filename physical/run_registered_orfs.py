@@ -40,9 +40,9 @@ def run_case(flow, design_root, work, row, cores, timeout):
     logfile=work/f"{top}.make.log"
     out=work/"results"/"sky130hd"/top/"base"
     emitted={name:str(out/name) for name in ARTIFACTS if (out/name).is_file()}
-    receipt=work/f"{top}.receipt.json"
-    if receipt.is_file() and len(emitted)==len(ARTIFACTS):
-        old=json.loads(receipt.read_text())
+    route_metadata=work/f"{top}.route.json"
+    if route_metadata.is_file() and len(emitted)==len(ARTIFACTS):
+        old=json.loads(route_metadata.read_text())
         if old["status"]=="routed":
             return old
     if logfile.exists():
@@ -62,7 +62,7 @@ def run_case(flow, design_root, work, row, cores, timeout):
     answer={"case":top,"status":status,"return_code":rc,"start_utc":begin,
             "elapsed_s":time.monotonic()-begin_tick,"command":command,"log":str(logfile),
             "results":emitted,"expected_routes":list(ARTIFACTS)}
-    receipt.write_text(json.dumps(answer,indent=2)+"\n")
+    route_metadata.write_text(json.dumps(answer,indent=2)+"\n")
     return answer
 
 

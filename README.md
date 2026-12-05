@@ -37,7 +37,7 @@ python3 physical/measure_registered_orfs.py --flow "$ORFS_FLOW" \
 
 The 16-bit sequential configuration sets the clock port to the left edge, as in the archived route. The files in `results/` report extracted timing and activity-based power estimates. `physical/capture_pvt.tcl` takes a routed ODB, SDC, SPEF, gate-level VCD, and one Liberty view per run. Its environment variables specify the paths and expected corner.
 
-The two published 16-bit layout views use the top-level M1–M5 geometry of the GDS streams identified in `physical/gds-readback.json`. With KLayout 0.30.13, `physical/gds_routing_layers.py` uses that receipt to read the original streams and validate their hashes before exporting geometry. A fresh route may differ at byte level across tool builds.
+The two published 16-bit layout views use the top-level M1–M5 geometry of the GDS streams identified in `physical/gds-readback.json`. With KLayout 0.30.13, `physical/gds_routing_layers.py` verifies the original stream hashes before exporting geometry. A fresh route may differ at byte level across tool builds. `physical/environment.txt` gives the tool versions and input hashes of the reference implementation. `SHA256SUMS.txt` gives the hashes of the files in this release.
 
 ## Replay the public waveforms
 

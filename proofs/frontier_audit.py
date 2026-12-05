@@ -135,7 +135,7 @@ def main():
         for common in (False,True)
     ]
     assert all(r["matched"]<r["source_residues"] for r in floors if len(r["fixed_floor"])==2)
-    result={"epistemic_scope":"Integer-domain certificates for ECG geometry, audit of mathematical constraints",
+    result={"description":"Integer-domain certificates for ECG geometry, audit of mathematical constraints",
             "four_ports_delta4_lower":lower, "constructive_cases":achievable,
             "universal_collision_below_delta_minus_one":analytic_collision,
             "reference_port_tests":floors}

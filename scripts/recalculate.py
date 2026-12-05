@@ -1,4 +1,4 @@
-"""Recompute the author-review headline values from recorded experiment counts."""
+"""Recalculate the reported results from the archived tables."""
 
 import csv
 from hashlib import sha256
@@ -116,7 +116,7 @@ def main():
     evidence = {}
     for check in (waveform_replay, pvt, activity, downstream, faults):
         results, source = check()
-        evidence[check.__name__] = {"results": results, "source": str(source),
+        evidence[check.__name__] = {"results": results, "source": source.relative_to(ROOT).as_posix(),
                                    "sha256": sha256(source.read_bytes()).hexdigest()}
     print(json.dumps(evidence, indent=2, ensure_ascii=False))
 

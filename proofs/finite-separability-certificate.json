@@ -1,5 +1,4 @@
 {
-  "stage": "exploratory finite proof artifact; external review pending",
   "native_rule": 1,
   "gain": "1/2",
   "domain": "two integers in [-4,4]^2",

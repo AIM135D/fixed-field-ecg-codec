@@ -3,7 +3,7 @@
   "description": "Versioned implementation, proof certificates, reproduction scripts, and derived evaluation tables for a fixed-field ECG codec. The artifact covers the four-LUT decoder, registered SKY130HD implementations, and replay of the original PhysioNet releases.",
   "upload_type": "software",
   "license": "MIT",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "creators": [
     {"name": "Chen, Yiming", "affiliation": "Pingdingshan University"},
     {"name": "Cheng, Mengting", "affiliation": "Pingdingshan University"},

@@ -5,8 +5,8 @@ Yosys 0.68+post (git sha1 UNKNOWN, Release, GNU /usr/local/bin/wrapped-cc/g++ 15
 iverilog	12.0-3
 Python 3.14.4
 KLayout 0.30.13
-23a7ebdad23f66ca79ce03ad951d5857a9c7f8b4a77c0dc5c446939c3e0209a3  /eda-input/registered-eight/manifest.json
-08e36ea3db0698502452e253c0731e728ca97360e852cdd8752be68490d3cd21  /eda-input/run_registered_orfs.py
-fba9da061a6792e26033ca8f3e9a9f4d6883e4afde4cd368fc45fe4b05aede35  /eda-input/measure_registered_orfs.py
-c722a6feceea3511e28ad04673b585eba3317381ac72c281c071a4712b0d371b  /eda-input/verify_postroute_results.py
-ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9  /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+23a7ebdad23f66ca79ce03ad951d5857a9c7f8b4a77c0dc5c446939c3e0209a3  manifest.json
+08e36ea3db0698502452e253c0731e728ca97360e852cdd8752be68490d3cd21  run_registered_orfs.py
+fba9da061a6792e26033ca8f3e9a9f4d6883e4afde4cd368fc45fe4b05aede35  measure_registered_orfs.py
+c722a6feceea3511e28ad04673b585eba3317381ac72c281c071a4712b0d371b  verify_postroute_results.py
+ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9  sky130_fd_sc_hd__tt_025C_1v80.lib
